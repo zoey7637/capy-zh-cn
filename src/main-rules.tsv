@@ -1,0 +1,47 @@
+Tab ${}	标签页 {0}
+Quit ${}	退出 {0}
+Grant ${}…	授予 {0}…
+Current version: ${}	当前版本：{0}
+Remove this pairing from this ${}?	从此{0}移除配对？
+Move ${} to Applications?	将 {0} 移到“应用程序”？
+${} keeps running in the tray	{0} 将继续在托盘中运行
+A new version of ${} is downloading	{0} 新版本正在下载
+Version ${} installs when the app restarts	版本 {0} 将在应用重启时安装
+You're using the latest version of ${}	你正在使用最新版本的 {0}
+A new version of ${} is ready to install	{0} 新版本已准备好安装
+The pairing was ${}: start it again	配对状态为 {0}：请重新开始
+Folder was not found: ${}	未找到文件夹：{0}
+Folder already exists at ${}	文件夹已存在于 {0}
+Unknown editor: ${}	未知编辑器：{0}
+No linked folder on this Mac holds ${}	此 Mac 上没有链接文件夹包含 {0}
+No ${} installer in the latest release	最新版本中没有 {0} 安装程序
+Could not initialize git in the folder: ${}	无法在文件夹中初始化 Git：{0}
+The worktree folder could not be saved: ${}	无法保存工作树文件夹：{0}
+Folder is not shared from this device: ${}	文件夹未从此设备共享：{0}
+Folder is outside the reachable folders: ${}	文件夹在可访问文件夹之外：{0}
+Path is not inside a folder this ${} shares	路径不在此 {0} 共享的文件夹内
+Could not create the clone folder: ${}	无法创建克隆文件夹：{0}
+Clone folder could not be recorded durably: ${}	无法持久记录克隆文件夹：{0}
+Linked folder could not be recorded durably: ${}	无法持久记录链接文件夹：{0}
+Clone destination must be an absolute path: ${}	克隆目标必须是绝对路径：{0}
+Could not write the worktree row: ${}	无法写入工作树行：{0}
+Could not remove the worktree row: ${}	无法移除工作树行：{0}
+Import worker exited before completion: ${}	导入 worker 在完成前退出：{0}
+Import upload exceeds ${} bytes	导入上传超过 {0} 字节
+output exceeded ${} bytes	输出超过 {0} 字节
+The response exceeded the ${} byte response limit	响应超过 {0} 字节限制
+The test render did not finish within ${}ms	测试渲染未在 {0}ms 内完成
+The diff of ${}#${} exceeds ${} bytes	{0}#{1} 的差异超过 {2} 字节
+Could not inspect this folder with git ${}: ${}	无法用 git {0} 检查此文件夹：{1}
+Device grant refused: ${}: ${}	设备授权被拒绝：{0}：{1}
+The preload script failed: ${}	preload 脚本失败：{0}
+Key export failed: ${}	密钥导出失败：{0}
+Key generation failed: ${}	密钥生成失败：{0}
+Secure Enclave helper refused: ${}	Secure Enclave 助手拒绝：{0}
+Stored key does not import: ${}	存储的密钥无法导入：{0}
+Key list moved to version ${}	密钥列表移至版本 {0}
+Key ${} added by typed code	密钥 {0} 通过输入代码添加
+gh answered more than ${} bytes for ${}	gh 为 {1} 返回超过 {0} 字节
+gh answered without a repository id for ${}	gh 未返回 {0} 的仓库 ID
+No remote of ${} resolves a host for ${}	{0} 的远程未解析到 {1} 的主机
+No download URL for ${}	没有 {0} 的下载 URL

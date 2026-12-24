@@ -1,0 +1,600 @@
+What the number counts.	该数字统计的内容。
+You now own this folder	你现在拥有此文件夹
+A label above the field.	字段上方的标签。
+A label above the input.	输入框上方的标签。
+arrow-undo-up, back, top	撤销箭头、返回、顶部
+Attached Windows machine	已附加 Windows 机器
+Backport diff lane fixes	回移差异通道修复
+Booted mobile device for	已启动移动设备
+browser-tabs, tab-groups	浏览器标签页、标签组
+Building the desktop app	正在构建桌面应用
+calendar-edit, date-edit	编辑日历、编辑日期
+Cancelling webhook batch	正在取消 Webhook 批次
+CapySandbox prod cluster	CapySandbox 生产集群
+Change service user icon	更改服务用户图标
+Changed since this guide	自本指南以来已更改
+Cheapest for quick edits	快速编辑最便宜
+Claude seat fork summary	Claude 席位分叉摘要
+Command palette skeleton	命令面板骨架
+Comment on selected text	评论所选文本
+Composer paste of images	输入框粘贴图片
+Connect your own account	连接你自己的账户
+Connecting to the server	正在连接服务器
+Continue on paid credits	使用付费额度继续
+Could not deny this code	无法拒绝此代码
+Couldn’t read phone logs	无法读取手机日志
+Couldn’t replace machine	无法更换机器
+Create your Capy account	创建你的 Capy 账户
+Destination organization	目标组织
+Discard unsaved changes?	放弃未保存的更改？
+Disconnect secondary app	断开辅助应用
+Disconnect workspace app	断开工作区应用
+Each time credits reload	每次额度充值
+embedded URL credentials	嵌入的 URL 凭据
+eraser, rubber, clean-up	橡皮擦、橡胶、清理
+Everyone in organization	组织中的所有人
+Everything stays visible	一切保持可见
+File mapping diagnostics	文件映射诊断
+Finding the group header	正在查找分组标题
+finger-print-1, touch-id	指纹、触控 ID
+fire-1, flame, hot, heat	火焰、火、热、热度
+For threads started from	对于从...开始的线程
+Google returned HTTP 503	Google 返回 HTTP 503
+HashiCorp Vault JWT auth	HashiCorp Vault JWT 认证
+Input plus output tokens	输入加输出令牌
+Installation unavailable	安装不可用
+Invoice awaiting payment	发票等待付款
+Issue list from replicas	来自副本的议题列表
+It may have been deleted	它可能已被删除
+Let Capy set up a server	让 Capy 配置服务器
+Listed drive share links	已列出云盘共享链接
+Loading machine settings	正在加载机器设置
+magnifying-glass, search	放大镜、搜索
+Marking ready for review	正在标记为准备评审
+minimize, window, layout	最小化、窗口、布局
+Moved workspace to cloud	已将工作区迁移到云端
+Negotiating the protocol	正在协商协议
+Nightly dependency audit	每夜依赖审计
+No organization selected	未选择组织
+Open the link to anyone?	向任何人开放链接？
+Organization access lost	组织访问权限丢失
+Organization connections	组织连接
+Organization unavailable	组织不可用
+Passkey for Capy desktop	Capy 桌面版通行密钥
+Passkey sign-in required	需要通行密钥登录
+plugin-1, power, adapter	插件、电源、适配器
+Preview completion sound	预览完成提示音
+Profiling the web bundle	正在分析 web 包
+Pull requests and issues	拉取请求与议题
+Read from the repository	从仓库读取
+Reading themes in review	正在读取评审中的主题
+Reconnect flake by model	按模型重连不稳定测试
+Reference another thread	引用另一个线程
+Reload target in dollars	充值目标（美元）
+Removing Windows machine	正在移除 Windows 机器
+Reported customer signal	已报告客户信号
+Requires a billing admin	需要账单管理员
+Reviewing recent changes	正在评审最近更改
+rotate, rotation, x-axis	旋转、旋转、X 轴
+Running the digest tests	正在运行摘要测试
+Running the full CI gate	正在运行完整 CI 门禁
+Running the visual suite	正在运行视觉测试套件
+Save your recovery codes	保存你的恢复码
+Searched the marketplace	已搜索市场
+Second e2b cluster (SLC)	第二个 e2b 集群（SLC）
+Service-user description	服务用户描述
+shield-break, not-secure	盾牌破裂、不安全
+Shop: lazy load item art	商店：延迟加载物品图
+Start threads from Slack	从 Slack 启动线程
+Started a snapshot build	已开始快照构建
+Started screen recording	已开始屏幕录制
+Stopped screen recording	已停止屏幕录制
+Subscribe when you write	写入时订阅
+The image could not load	图片无法加载
+The pull request number.	拉取请求编号。
+The streaming affordance	流式输出提示
+This path already exists	此路径已存在
+Trusted-passkey deadline	可信通行密钥截止时间
+Unexpected first message	意外的首条消息
+Updated review thread on	已更新评审线程于
+Upload a private picture	上传私有图片
+Upload failed: no target	上传失败：无目标
+URL to open on the phone	要在手机上打开的 URL
+Waiting for CI on PR 218	正在等待 PR 218 的 CI
+What should we call you?	我们该怎么称呼你？
+whatever the ticket says	以工单为准
+When unavailable or full	当不可用或已满时
+Work in your own folders	在你自己的文件夹中工作
+You now own this project	你现在拥有此项目
+A draft until you save it	保存前为草稿
+Activity line transitions	活动行过渡
+Add environment variables	添加环境变量
+Adjust organization image	调整组织图标
+Admins manage this plugin	管理员管理此插件
+agent, flow, diagram, org	智能体、流程、图表、组织
+Agents this thread spawns	此线程生成的智能体
+Ask for follow-up changes	请求后续更改
+asks for a touch each use	每次使用都需要触摸
+Attaching Windows machine	正在附加 Windows 机器
+Billing interval specimen	计费周期样本
+Booting mobile device for	正在启动移动设备
+calendar-clock, date-time	日历时钟、日期时间
+Capy's published identity	Capy 公开的身份
+Change organization image	更改组织图标
+Checked MCP server update	已检查 MCP 服务器更新
+Checked out drive version	已检出云盘版本
+Choose organization image	选择组织图标
+code-analyze, vibe-coding	代码分析、氛围编程
+Collapse activity details	折叠活动详情
+Compact at (your threads)	压缩阈值（你的线程）
+Connect one and try again	连接一个后重试
+console-sparkle, Terminal	控制台闪光、终端
+Could not save the server	无法保存服务器
+Couldn’t install on phone	无法安装到手机
+Couldn't load every drive	无法加载所有云盘
+Create a new organization	创建新组织
+Dashboard background file	仪表板背景文件
+Delete branch after merge	合并后删除分支
+Deploy Cloud Run services	部署 Cloud Run 服务
+Desktop admission refused	桌面准入被拒绝
+Disconnect workspace app?	断开工作区应用？
+Expected a Stream payload	应为 Stream 负载
+Fall back to Capy's cloud	回退到 Capy 云端
+Fix the R-42 report total	修复 R-42 报告总计
+for environment variables	用于环境变量
+Fork pull request reviews	分叉拉取请求评审
+Git for Windows installed	已安装 Windows 版 Git
+globe, network, translate	地球、网络、翻译
+Invite your team by email	通过邮箱邀请你的团队
+Listing drive share links	正在列出云盘共享链接
+Loading email preferences	正在加载邮箱偏好
+macbook, laptop, computer	MacBook、笔记本电脑、电脑
+Make Capy look like yours	让 Capy 拥有你的风格
+Mention someone on GitHub	在 GitHub 上提及某人
+Mobile builds and devices	移动端构建与设备
+Monthly referral kickback	每月推荐返利
+Moving workspace to cloud	正在将工作区迁移到云端
+Next issue that needs you	下一个需要你处理的议题
+No matching pull requests	无匹配的拉取请求
+No plugins or MCP servers	无插件或 MCP 服务器
+No threads in this folder	此文件夹中无线程
+On the add-on's Usage tab	在附加组件的“用量”选项卡上
+Open links in desktop app	在桌面应用中打开链接
+Open Members to try again	打开成员页面重试
+Open to your email domain	向你的邮箱域名开放
+Organization instructions	组织指令
+Paired to another account	已配对到另一个账户
+Pasted images upload once	粘贴的图片只上传一次
+Plugins and guided review	插件与引导式评审
+Rate limit the public API	对公共 API 限流
+Reading cloud credentials	正在读取云端凭据
+Reading customer evidence	正在读取客户证据
+Recorded customer problem	已记录客户问题
+Regenerate the title when	重新生成标题当
+Remove Modal credentials?	移除 Modal 凭据？
+Reopened review thread on	已重新打开评审线程于
+Reporting customer signal	正在报告客户信号
+Repositories and branches	仓库与分支
+Repository access changed	仓库访问权限已更改
+Required for your account	你的账户需要
+Resolved review thread on	已解决评审线程于
+Rotate this dock's token?	轮换此机器坞的令牌？
+Run this on your computer	在你的电脑上运行
+Running the billing suite	正在运行账单测试套件
+screen-capture, recording	屏幕捕获、录制
+Search or type a model id	搜索或输入模型 ID
+Search or type a model ID	搜索或输入模型 ID
+Searching the marketplace	正在搜索市场
+Selected no memory topics	未选择记忆主题
+Send the image check page	发送图片检查页面
+shipping, truck, delivery	运输、卡车、送货
+Shown across your account	显示在你的账户中
+Shown in the model picker	显示在模型选择器中
+Starting a snapshot build	正在开始快照构建
+Starting screen recording	正在开始屏幕录制
+Stop requiring a passkey?	不再要求通行密钥？
+Stopping screen recording	正在停止屏幕录制
+studio-display, xdr, imac	Studio Display、XDR、iMac
+table, spreedsheet, chart	表格、电子表格、图表
+Teams like yours add this	像你这样的团队会添加
+This change was not saved	此更改未保存
+Thread batch is too large	线程批次过大
+Thread list from replicas	来自副本的线程列表
+Thread page from replicas	来自副本的线程页面
+Threads on cloud machines	云机器上的线程
+Tighten the settings rows	收紧设置行
+toggle, settings, control	切换、设置、控制
+Unread dots clear on open	打开时清除未读圆点
+Updating review thread on	正在更新评审线程于
+Voice input failed, retry	语音输入失败，请重试
+Waiting for the connector	正在等待连接器
+Walkthrough after the fix	修复后的演练
+What the switch controls.	开关控制的内容。
+When should Capy use this	Capy 何时应使用此
+Add Capy to your workspace	将 Capy 添加到你的工作区
+Approve or request changes	批准或请求更改
+Attempt before checks pass	检查通过前的尝试
+Automation schedule editor	自动化计划编辑器
+Bring a model subscription	自带模型订阅
+broom, brush, clear, clean	扫帚、刷子、清除、清洁
+bubble-wide, message, chat	宽气泡、消息、聊天
+Captains and Issues are GA	队长和议题已正式发布
+capy-mini joined Club Capy	capy-mini 加入了 Club Capy
+Checking MCP server update	正在检查 MCP 服务器更新
+Checking out drive version	正在检出云盘版本
+circle-half-fill, contrast	半填充圆、对比度
+Compacted from 142K tokens	已从 142K Token 压缩
+Compacted the conversation	已压缩对话
+Copies something not shown	复制未显示的内容
+Could not check the server	无法检查服务器
+Could not load invitations	无法加载邀请
+Could not load more labels	无法加载更多标签
+Crew round-ups, 500 events	团队汇总，500 个事件
+Describe this pull request	描述此拉取请求
+Envs wrapper re-exec guard	环境包装器重执行保护
+Expected a valid JSON line	应为有效的 JSON 行
+Failed to regenerate title	重新生成标题失败
+Feedback without approving	不批准但提供反馈
+Finding toast height reads	查找提示高度读取
+Forked with a summary from	分叉自...并附带摘要
+GitHub refused this action	GitHub 拒绝了此操作
+Gravity ad card experiment	Gravity 广告卡片实验
+Having trouble signing in?	登录遇到问题？
+IAM role with web identity	带 Web 身份的 IAM 角色
+Identity Provider Metadata	身份提供商元数据
+Image could not be decoded	图片无法解码
+Jump to sidebar thread 1–9	跳转到侧边栏线程 1–9
+Leave a comment (optional)	留下评论（可选）
+Locked by workspace policy	被工作区策略锁定
+Make this thread a Captain	将此线程设为队长
+Media comments flow (dark)	媒体评论流程（深色）
+minimize-45, arrow, shrink	最小化、箭头、收缩
+No dependency repositories	无依赖仓库
+Non-admin on the org scope	组织范围内的非管理员
+Only you see and use these	只有你能看到和使用
+Open its page to try again	打开其页面重试
+Organization for this deal	此交易的组织
+Over the 2 GiB total limit	超过 2 GiB 总限制
+Over the 250 MB file limit	超过 250 MB 文件限制
+password, lock, protection	密码、锁、保护
+Payload must be a FormData	负载必须是 FormData
+Phone added to this thread	手机已添加到此线程
+Pick this project's folder	选择此项目的文件夹
+Plan and purchased credits	套餐与购买的额度
+Prune dead stacking tokens	清理失效的堆叠令牌
+Pull request checks rollup	拉取请求检查汇总
+Re-running the toast suite	正在重新运行提示套件
+Reading the branch history	正在读取分支历史
+Reading the fix branch log	正在读取修复分支日志
+Recommended for your stack	为你的技术栈推荐
+Recording customer problem	正在记录客户问题
+Reopening review thread on	正在重新打开评审线程于
+Resolving review thread on	正在解决评审线程于
+Retry Revyl uploads on 502	在 502 时重试 Revyl 上传
+Seeding the local database	正在填充本地数据库
+Settings row, three states	设置行，三种状态
+Shared by the organization	由组织共享
+Shared threads and reviews	共享线程与评审
+shield-access, full-access	盾牌访问、完全访问
+Show pull request overview	显示拉取请求概览
+sparkle-2, star, magic, ai	闪光、星星、魔法、AI
+Stop getting product news?	停止接收产品动态？
+Teammates can control apps	队友可以控制应用
+Turn on computer use first	先开启电脑操作
+Unauthorized store session	未授权的商店会话
+Visuals drawn with the kit	使用工具包绘制的可视化
+When should Capy use this?	Capy 何时应使用此？
+Who is this workspace for?	此工作区面向谁？
+You choose who gets access	你选择谁获得访问权限
+{ "light": {}, "dark": {} }	{ "light": {}, "dark": {} }
+A label above the dropdown.	下拉菜单上方的标签。
+A short line above the bar.	栏上方的一行简短文字。
+A URL or path keeps its end	URL 或路径保留末尾
+Add people or service users	添加成员或服务用户
+Added when you finish setup	完成配置时添加
+Adjust dashboard background	调整仪表板背景
+Adjust organization picture	调整组织图片
+Annotate in the desktop app	在桌面应用中标注
+App Federation Metadata Url	应用联合元数据 URL
+Approve clean pull requests	批准干净的拉取请求
+bookmark, banner, flag, tag	书签、横幅、旗帜、标签
+Browser key is not readable	浏览器密钥不可读
+Build the group look on iOS	在 iOS 上构建分组外观
+Build the Windows installer	构建 Windows 安装程序
+Bump Effect to 4.0.0-rc.112	将 Effect 升级到 4.0.0-rc.112
+Capy can reach 1 repository	Capy 可访问 1 个仓库
+Capy sent an empty response	Capy 发送了空响应
+Capy took it out of Explore	Capy 已将其移出探索
+Change organization picture	更改组织图片
+Changes needed before merge	合并前需要更改
+Compacting the conversation	正在压缩对话
+Computer picture in picture	电脑画中画
+Confirm organization action	确认组织操作
+Connect your GitHub account	连接你的 GitHub 账户
+Connected, not verified yet	已连接，尚未验证
+Could not finish signing in	无法完成登录
+Could not load ignore paths	无法加载忽略路径
+Could not load issue states	无法加载议题状态
+Could not load Linear teams	无法加载 Linear 团队
+Could not stream the screen	无法串流屏幕
+Couldn’t put phone to sleep	无法让手机休眠
+Create or join organization	创建或加入组织
+Delete account permanently?	永久删除账户？
+Every sidebar state at 1440	1440 宽度下的所有侧边栏状态
+Fewer monthly model credits	更少的每月模型额度
+File changed on the machine	机器上的文件已更改
+Full CI suite with coverage	带覆盖率的完整 CI 套件
+globe-2, network, translate	地球、网络、翻译
+GPU and Windows VMs are off	GPU 和 Windows 虚拟机已关闭
+hardcoded secret assignment	硬编码密钥赋值
+Install the Capy GitHub App	安装 Capy GitHub 应用
+Keeps up as new models ship	随新模型发布保持更新
+keyboard, midi, keys, piano	键盘、MIDI、琴键、钢琴
+layout-column, grid, column	布局列、网格、列
+Leave blank to keep current	留空以保持当前值
+List-price limit in dollars	标价上限（美元）
+Machine spec catalog dedupe	机器规格目录去重
+minus-large, remove, delete	大减号、移除、删除
+minus-small, remove, delete	小减号、移除、删除
+Mode, colors and background	模式、颜色和背景
+Mute new threads by default	默认静音新线程
+No issues are in this state	此状态下没有议题
+No runs match these filters	没有运行匹配这些筛选
+Only you can open this link	只有你能打开此链接
+Paid from your Capy credits	从你的 Capy 额度支付
+Personal Linear read access	个人 Linear 读取权限
+Platform default underneath	底层为平台默认
+Pricing menu, November 2026	定价菜单，2026 年 11 月
+Project and service account	项目和服务账户
+Pull request not synced yet	拉取请求尚未同步
+Pull view, before and after	拉取视图，前后对比
+Reading the importer layout	正在读取导入器布局
+Reading the restart journal	正在读取重启日志
+Refresh the toast snapshots	刷新提示快照
+Reload threshold in dollars	充值阈值（美元）
+Remove dashboard background	移除仪表板背景
+Require zero data retention	要求零数据保留
+Running the core test suite	正在运行核心测试套件
+Search by person or subject	按人员或主题搜索
+Set up single sign-on first	先设置单点登录
+Sidebar keyboard jump hints	侧边栏键盘跳转提示
+Sign in with single sign-on	使用单点登录登录
+Snapshot status unavailable	快照状态不可用
+Start Capy when you sign in	登录时启动 Capy
+studio-display, thunderbolt	Studio Display、雷雳
+sun, light-mode, day, today	太阳、浅色模式、白天、今天
+Switch Captains and Threads	切换队长和线程
+The old URL stopped working	旧 URL 已停止工作
+The thread is still running	线程仍在运行
+Timing the snapshot restore	计时快照恢复
+Tool labels from real calls	来自真实调用的工具标签
+Two-step verification added	已添加两步验证
+An open read holds this name	打开的读取占用此名称
+appearance-dark-mode, switch	深色模式外观、开关
+arrows-repeat-circle, repost	循环箭头、转发
+Backfill the flake dashboard	回填不稳定测试仪表板
+bash {"command":"pnpm test"}	bash {"command":"pnpm test"}
+changes, plus-minus, compare	更改、加减、比较
+Cloud machine couldn't start	云机器无法启动
+Confirm the machine is yours	确认机器属于你
+Connect personal read access	连接个人读取权限
+Could not load service users	无法加载服务用户
+Could not stream this window	无法串流此窗口
+credit-card-1, card, payment	信用卡、卡片、支付
+Dashboard background preview	仪表板背景预览
+Disconnect dependency reader	断开依赖读取器
+Done pressed in the terminal	在终端中按下了完成
+Draft the Q4 incident review	起草 Q4 事件复盘
+Drive mode on cloud machines	云机器上的云盘模式
+Explicit value drops the tag	显式值会丢弃标签
+folders-2, collection, stuff	文件夹、收藏、物品
+For support and API requests	用于支持和 API 请求
+Generate pull request guides	生成拉取请求指南
+GitHub personal access token	GitHub 个人访问令牌
+Investigate slow cold starts	调查冷启动缓慢
+Mention @Capy in any channel	在任意频道提及 @Capy
+Message images, after (dark)	消息图片，之后（深色）
+minus-medium, remove, delete	中减号、移除、删除
+Monthly spend cap in dollars	每月支出上限（美元）
+New threads branch from here	新线程从此处分叉
+No inheritance, plain select	无继承，普通选择
+No tokens in selected period	所选时段内无令牌
+Only your threads can use it	只有你的线程可以使用
+Optional first line in bold.	可选的首行加粗。
+people, user, person, avatar	成员、用户、人、头像
+Pixel 9 added to this thread	Pixel 9 已添加到此线程
+plan, process, connect, path	计划、流程、连接、路径
+Press a modifier + any digit	按修饰键 + 任意数字
+Preview not found or expired	预览未找到或已过期
+Private threads and projects	私有线程和项目
+Production telemetry details	生产遥测详情
+Project and app registration	项目和应用注册
+Reading the release calendar	正在读取发布日历
+Reading your projects folder	正在读取你的项目文件夹
+Require a passkey to sign in	登录需要通行密钥
+Review machine 24h retention	评审机器 24 小时保留
+Review repository conditions	评审仓库条件
+Revoke storage is unreadable	撤销存储不可读
+Run Capy on your own machine	在你自己的机器上运行 Capy
+Running the rate limit tests	正在运行限流测试
+SCO-1234 running with Opus 5	SCO-1234 正在使用 Opus 5 运行
+Security and account notices	安全和账户通知
+settings-gear-1, preferences	设置齿轮、偏好设置
+settings-gear-2, preferences	设置齿轮、偏好设置
+Shared files are unavailable	共享文件不可用
+shield, security, protection	盾牌、安全、保护
+Site header stacking cleanup	站点头部堆叠清理
+square-minus, remove, delete	方框减号、移除、删除
+Start your first review here	在此开始你的首次评审
+Stop recording and keep text	停止录制并保留文本
+Switch to favorite model 1–9	切换到收藏模型 1–9
+Sync Linear labels to GitHub	将 Linear 标签同步到 GitHub
+The pager moves between asks	分页器在请求间移动
+Totals fix and date-fns bump	总计修复和 date-fns 升级
+Turn off new sign-in alerts?	关闭新登录提醒？
+user, people, person, member	用户、成员、人、成员
+Vite dev server on port 5173	端口 5173 上的 Vite 开发服务器
+When included usage runs out	当包含的用量用完时
+Workload Identity Federation	工作负载身份联合
+You've hit your 5-hour limit	你已达到 5 小时限制
+Your team is already on Capy	你的团队已在 Capy 上
+A few things worth turning on	几项值得开启的功能
+A picked model is never reset	已选模型永不被重置
+About the GitHub status check	关于 GitHub 状态检查
+Allowed on Maya's MacBook Pro	已在 Maya 的 MacBook Pro 上允许
+Always sent to admins for now	目前始终发送给管理员
+appearance-light-mode, switch	浅色模式外观、开关
+Automations digest email copy	自动化摘要邮件文案
+book-simple, guide, info, faq	书本、指南、信息、FAQ
+buildings, company, workspace	建筑、公司、工作区
+camera-1, picture, image, cam	相机、图片、图像、摄像头
+Can find and open this thread	可以找到并打开此线程
+Can find and use this Captain	可以找到并使用此队长
+Captain sidebar from replicas	来自副本的队长侧边栏
+Capy support will contact you	Capy 支持团队会联系你
+capy-workspace.tar.gz, 1.2 GB	capy-workspace.tar.gz，1.2 GB
+Click the model to pin a spot	点击模型以固定位置
+Couldn’t check single sign-on	无法检查单点登录
+Cut to fit the context window	裁剪以适应上下文窗口
+Deep reasoning for long tasks	长任务的深度推理
+Dispatching the desktop build	正在调度桌面构建
+Draft the 0.5.0 release notes	起草 0.5.0 发布说明
+Edit the existing one instead	改为编辑现有的
+Exported the article as a PDF	已将文章导出为 PDF
+Find the phones article files	查找手机文章文件
+Flaky e2e on the threads page	线程页面上的不稳定端到端测试
+heart-beat, heart rate, pulse	心跳、心率、脉搏
+Invalid thread batch workload	无效的线程批次负载
+Join an existing organization	加入现有组织
+Manage Google Workspace OAuth	管理 Google Workspace OAuth
+Manage this Captain's picture	管理此队长的头像
+May people make private work?	成员可以创建私有工作吗？
+Maya's MacBook Pro is offline	Maya 的 MacBook Pro 已离线
+Merge-conflict max thread age	合并冲突最大线程时长
+Message images, before (dark)	消息图片，之前（深色）
+Monthly reload cap in dollars	每月充值上限（美元）
+Next unread Captain or thread	下一个未读队长或线程
+Open and recent pull requests	打开和最近的拉取请求
+Organization API key required	需要组织 API 密钥
+Paired computers Capy can use	Capy 可用的已配对电脑
+Paused, its replies stay here	已暂停，其回复保留在此
+Publish the CLI 0.6.0 release	发布 CLI 0.6.0
+Pull request states to match.	要匹配的拉取请求状态。
+Reasoning: summary, displayed	推理：摘要，已显示
+Received invalid socket event	收到无效的套接字事件
+Require two-step verification	要求两步验证
+Retry flaky jobs with backoff	带退避重试不稳定任务
+Revoke storage is unavailable	撤销存储不可用
+rotate the token to reconnect	轮换令牌以重新连接
+Run threads on your own hosts	在你自己的主机上运行线程
+Running the browser e2e suite	正在运行浏览器端到端套件
+Running the event store suite	正在运行事件存储套件
+Running the staging migration	正在运行预发布迁移
+Sign in with SSO to reconnect	使用 SSO 登录以重新连接
+Signing you in to the preview	正在为你登录预览
+Signs out your other sessions	退出你的其他会话
+Skills available to the agent	智能体可用的技能
+Split it into smaller uploads	拆分为更小的上传
+Started a snapshot test build	已开始快照测试构建
+Stop getting onboarding tips?	停止接收新手提示？
+target, focus, do-not-disdurb	目标、聚焦、请勿打扰
+That project no longer exists	该项目已不存在
+The model declined to respond	模型拒绝回复
+Try features before they ship	在功能发布前试用
+Turn on two-step verification	开启两步验证
+Waiting for your other device	正在等待你的其他设备
+Who sees new work by default?	默认谁可以看到新工作？
+Your draft has not been saved	你的草稿尚未保存
+Allow Drive lazy mounts (FUSE)	允许云盘延迟挂载（FUSE）
+Balanced cost and intelligence	成本与智能均衡
+Billed to your Modal workspace	计入你的 Modal 工作区
+Blocked by organization policy	被组织策略阻止
+brain, thinking, human, clever	大脑、思考、人类、聪明
+bubble-dots, comment, feedback	气泡点、评论、反馈
+bubble-plus, comment, feedback	气泡加号、评论、反馈
+Choose the repos Capy works in	选择 Capy 工作的仓库
+color-swatch, palette, colours	色板、调色板、颜色
+Composer attachment directions	输入框附件说明
+Computer use and browser steps	电脑操作和浏览器步骤
+Confirmed held drive deletions	已确认暂缓的云盘删除
+cursor-click, arrow, clickbait	光标点击、箭头、点击诱饵
+dot-grid-2x3, menu, drag, grab	点阵、菜单、拖动、抓取
+Drive nightly systems verified	云盘每夜系统已验证
+emoji-add-reaction, emoji-plus	添加表情回应、表情加号
+Error: spawnSync pg_ctl ENOENT	错误：spawnSync pg_ctl ENOENT
+Failed to parse socket message	解析套接字消息失败
+Files and folders in the repos	仓库中的文件和文件夹
+Finishing on your other device	正在你的其他设备上完成
+Gravity ad card, December 2026	Gravity 广告卡片，2026 年 12 月
+Input tokens served from cache	输入令牌来自缓存
+Layer index cached per backing	每层索引按后端缓存
+No identity provider connected	未连接身份提供商
+No threads match these filters	没有线程匹配这些筛选
+Onboarding checklist copy pass	新手清单文案校对
+Only the repositories you pick	仅你选择的仓库
+Open ChatGPT security settings	打开 ChatGPT 安全设置
+Optional pre-registered client	可选预注册客户端
+Optional, HCP Vault uses admin	可选，HCP Vault 使用管理员
+page-edit-text, document, file	编辑页面文本、文档、文件
+Personal Linear priority edits	个人 Linear 优先级编辑
+Pixel grid (zoom in to see it)	像素网格（放大可见）
+Plugins available to the agent	智能体可用的插件
+Port capy stacking token prune	移植 capy 堆叠令牌清理
+PR review checklist automation	PR 评审清单自动化
+Pricing table on mobile Safari	移动端 Safari 上的定价表
+Purchased credits never expire	购买的额度永不过期
+Reconnect personal read access	重新连接个人读取权限
+Reload to see the latest files	重新加载以查看最新文件
+Retry backoff in the scheduler	调度器中的重试退避
+Running full repository checks	正在运行完整仓库检查
+Running the report total tests	正在运行报告总计测试
+Save changes before automating	自动化前保存更改
+Search plugins and MCP servers	搜索插件和 MCP 服务器
+Starting a snapshot test build	正在开始快照测试构建
+Stop getting the weekly recap?	停止接收每周回顾？
+Suggested from recent activity	根据最近活动建议
+The device isn't streaming yet	设备尚未串流
+The provider rejected this key	提供商拒绝了此密钥
+The tray lists working threads	托盘列出工作中的线程
+This device is not paired here	此设备未在此配对
+Threads with usage this period	本周期有用量的线程
+Two-step verification required	需要两步验证
+Type-checking the core package	正在类型检查核心包
+Used when nobody picks a model	无人选择模型时使用
+Which suites should run there?	应在那里运行哪些套件？
+Work group with folded batches	带折叠批次的工作组
+Write instructions in markdown	用 Markdown 编写指令
+, extra credits at $1 per 1,000	，额外额度每 1,000 收费 $1
+A file name keeps its extension	文件名保留其扩展名
+Add credits to buy machine time	充值以购买机器时间
+Appearance could not be updated	无法更新外观
+arrow-down-circle, arrow-bottom	向下箭头圆圈、底部箭头
+Authorization credential header	授权凭据请求头
+Block and disconnect this dock?	阻止并断开此机器坞？
+bubble-alert, comment, feedback	气泡警报、评论、反馈
+bubble-check, comment, feedback	气泡对勾、评论、反馈
+Cap retry backoff after deploys	部署后限制重试退避
+Capy auto routes review for you	Capy 自动为你路由评审
+Capy can't confirm your sign-in	Capy 无法确认你的登录
+Capy finishes the first message	Capy 完成第一条消息
+Changes arrive as pull requests	更改以拉取请求形式到达
+Check your access and try again	检查你的访问权限后重试
+Checked MCP setup configuration	已检查 MCP 配置
+Checking which toast cases fail	正在检查哪些提示用例失败
+clock-snooze, timer, snooze, zz	时钟延后、计时器、延后、zz
+Confirming held drive deletions	正在确认暂缓的云盘删除
+Could not load your invitations	无法加载你的邀请
+Could not start the card update	无法开始卡片更新
+Couldn’t attach Windows machine	无法附加 Windows 机器
+Couldn’t remove Windows machine	无法移除 Windows 机器
+Device offline, stopped waiting	设备离线，已停止等待
+Devices paired by other members	其他成员配对的设备
+End every sandbox on this dock?	结束此机器坞上的所有沙箱？
+Files and folders on the device	设备上的文件和文件夹
+Invalid additional thread lists	无效的附加线程列表
+It no longer appears in Explore	它不再出现在探索中
+Launches and what's new in Capy	Capy 的发布与新功能
+line-chart-1, statistics, graph	折线图、统计、图表
+Loaded before the first message	在第一条消息前加载
+Map it to a role in your vendor	将其映射到你的供应商角色
+Marketing site OTLP status page	营销站点 OTLP 状态页

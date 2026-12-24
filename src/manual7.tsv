@@ -1,0 +1,750 @@
+microphone, mic, sound, podcast	麦克风、话筒、声音、播客
+Model calls the ledger metered.	账本计量的模型调用。
+No box chrome, for inline edits	无边框样式，用于行内编辑
+Offer to save a default project	提议保存默认项目
+passkeys, passkey, passwordless	通行密钥、通行密钥、无密码
+Paused, starts no new sandboxes	已暂停，不启动新沙箱
+Pick A or B for the sidebar row	为侧边栏行选择 A 或 B
+Program output beside its calls	程序输出在其调用旁
+Promoted to Captain as Platform	已晋升为 Platform 队长
+Rebasing on the stacking branch	正在堆叠分支上变基
+receipt-bill, purchase, invoice	收据、购买、发票
+Referral kickback qualification	推荐返利资格
+Render display math flush left.	行间公式左对齐渲染。
+Replaying the migration dry run	正在重放迁移试运行
+Review model is managed by Capy	评审模型由 Capy 管理
+Secondary text under the title.	标题下的次要文本。
+send, email, paper-plane, arrow	发送、邮件、纸飞机、箭头
+Severance terms, EU contractors	遣散条款，欧盟承包商
+Shortcut hints inline with text	快捷键提示与文本内联
+Showing the last known settings	显示最后已知的设置
+Shows under its name everywhere	在各处以名称显示
+Start again to get a fresh code	重新开始以获取新验证码
+The composer rail and its chips	输入框栏及其标签
+Titles you set by hand are kept	手动设置的标题会保留
+Tracing merged incident history	追踪已合并的事件历史
+Turn it on in Settings → Review	在 设置 → 评审 中开启
+Turn off failed payment alerts?	关闭支付失败提醒？
+Turn off two-step verification?	关闭两步验证？
+Turn on automatic reviews first	先开启自动评审
+Turn on Bake snapshots to build	开启烘焙快照以构建
+Turned off for the organization	已对组织关闭
+Update, error, and divider rows	更新、错误和分隔行
+We couldn't confirm the payment	我们无法确认付款
+When Capy should use this skill	Capy 何时应使用此技能
+Why this default could not run.	此默认值无法运行的原因。
+Wire OTLP exporter into workers	将 OTLP 导出器接入 worker
+Zero data retention models only	仅零数据保留模型
+A file exists at this path again	此路径下又存在文件
+A form value on the menu surface	菜单表面上的表单值
+A Kbd chip rides after the label	标签后跟随一个按键标签
+A pinned version holds this name	固定的版本占用此名称
+A rounded square, never a circle	圆角方形，绝非圆形
+A value in a row, copy beside it	行中的值，旁边可复制
+About 217 hours on 8 CPU / 32 GB	约 217 小时，8 CPU / 32 GB
+Actions for reading Slack as you	以你的身份读取 Slack 的操作
+An open conflict keeps this name	未解决的冲突占用此名称
+arrow-share-right, next, forward	右分享箭头、下一个、前进
+arrows-repeat-right-left, repost	左右循环箭头、转发
+Blocked by infrastructure policy	被基础设施策略阻止
+Both start when you finish setup	完成配置后两者都会启动
+Capy didn't approve this version	Capy 未批准此版本
+Check the installer upgrade path	检查安装程序升级路径
+Checking MCP setup configuration	正在检查 MCP 配置
+Could not load cloud credentials	无法加载云端凭据
+Could not load Modal credentials	无法加载 Modal 凭据
+Could not load this pull request	无法加载此拉取请求
+Couldn't connect to the terminal	无法连接到终端
+Delete the unused z-index tokens	删除未使用的 z-index 令牌
+Digits roll through place values	数字按位滚动
+Domains, single sign-on, and MFA	域名、单点登录和 MFA
+Dropped events, before and after	丢弃事件，前后对比
+Everyone who can see this thread	所有能看到此线程的人
+Explore, Themes, and Drive files	探索、主题和云盘文件
+Fix flaky machine reconnect test	修复不稳定的机器重连测试
+Ignore patterns, comma-separated	忽略模式，以逗号分隔
+images-1, photos, pictures, shot	图片、照片、图片、拍摄
+In Explore once Capy approves it	Capy 批准后进入探索
+invalid paints the danger border	无效时绘制危险边框
+Ledger backfill for last quarter	上季度账本回填
+List every caller of formatMoney	列出 formatMoney 的所有调用者
+List the merge words outstanding	列出未完成的合并词
+Needs you, the run waits on this	需要你处理，运行在等待
+No repositories are reviewed yet	尚未评审任何仓库
+Passkey deadline for this member	此成员的通行密钥截止时间
+Payment failed, update your card	支付失败，请更新银行卡
+Pick a day for the credits retry	选择额度重试日期
+Power-ups: pool particle effects	道具：池粒子效果
+Rebasing onto the release branch	正在变基到发布分支
+Replies stay in the Slack thread	回复保留在 Slack 线程中
+Report the failed git connection	报告失败的 Git 连接
+Repository in owner/repo format.	仓库格式为 owner/repo。
+Reviews and comments from people	来自人工的评审和评论
+Run the reconnect suite on Linux	在 Linux 上运行重连套件
+Run threads on your own computer	在你自己的电脑上运行线程
+Search members and service users	搜索成员和服务用户
+Searched MCP servers and plugins	已搜索 MCP 服务器和插件
+Send another message to continue	发送另一条消息以继续
+Served as soon as Capy adds them	Capy 添加后立即提供
+Set it up in Settings → Security	在 设置 → 安全 中设置
+Stripe restricted or webhook key	Stripe 受限密钥或 Webhook 密钥
+The device stream is unreachable	设备流不可达
+This account can't open previews	此账户无法打开预览
+This offer has already been used	此优惠已被使用
+This theme isn't in your library	此主题不在你的库中
+Tooltips stay inside split panes	工具提示保持在拆分窗格内
+Under Realm settings › Endpoints	在 Realm 设置 › 端点 下
+user-add, people, person, member	添加用户、成员、人、成员
+user-duo, team, members, persons	双人、团队、成员、人员
+Watching the desktop release run	正在关注桌面版发布运行
+Where Capy reviews pull requests	Capy 评审拉取请求的位置
+Your default for threads you own	你拥有的线程的默认值
+Add rate limits to the public API	为公共 API 添加速率限制
+Anything before I clear the hold?	清除暂缓前还有什么？
+Attachments aren't available here	此处不支持附件
+Capy couldn’t verify the provider	Capy 无法验证提供商
+Capy moved the workspace to cloud	Capy 已将工作区迁移到云端
+Check where the launch film lives	检查发布影片的位置
+Code, JSON, or one value per line	代码、JSON 或每行一个值
+Compact at (organization default)	压缩阈值（组织默认）
+Connected accounts and workspaces	已连接账户和工作区
+Cron previews the next three runs	Cron 预览接下来三次运行
+cross-large, crossed large, close	大叉、大叉号、关闭
+Disabled; not in the last listing	已禁用；不在上次列表中
+Drive not syncing on this machine	此机器上的云盘未同步
+Each opening and every later push	每次打开及之后的每次推送
+Email preferences are unavailable	邮箱偏好不可用
+exclamation-circle, info, warning	感叹号圆圈、信息、警告
+Fill in the ids from your gateway	填写你网关的 ID
+Interactive exec keepalive frames	交互式执行保活帧
+Labels merge instead of replacing	标签合并而非替换
+Launched on each thread's machine	在每个线程的机器上启动
+lg 64, the profile step's picture	lg 64，个人资料步骤的图片
+Long transcript for scroll probes	用于滚动探测的长转录
+Move billing to the ledger schema	将账单迁移到账本模式
+No rewards or applied credits yet	尚无奖励或已应用额度
+Onboarding call notes for Halcyon	Halcyon 的新手通话记录
+Only High findings block approval	仅高严重度发现阻止批准
+Only the combos the product ships	仅产品提供的组合
+Optional heading inside the card.	卡片内的可选标题。
+Path traversal in template upload	模板上传中的路径遍历
+Plugins and MCP servers you added	你添加的插件和 MCP 服务器
+Raised chips for standalone hints	独立提示的凸起标签
+Searching MCP servers and plugins	正在搜索 MCP 服务器和插件
+Security check expired, try again	安全检查已过期，请重试
+Sign in through it once to finish	通过它登录一次以完成
+Starts private, shared on purpose	默认私有，按需共享
+Stopped before the suite finished	在套件完成前停止
+The desktop canvas is not mounted	桌面画布未挂载
+Threads in one project can use it	一个项目中的线程可以使用
+Tighten the gap above the gallery	收紧画廊上方的间距
+to send feedback to the Capy team	向 Capy 团队发送反馈
+Type a command or search threads…	输入命令或搜索线程…
+Unhandled error in atom finalizer	原子终结器中的未处理错误
+Update the Slack connection first	先更新 Slack 连接
+user-edit, people, person, member	编辑用户、成员、人、成员
+volume-full, speaker, loud, sound	满音量、扬声器、响亮、声音
+volume-half, speaker, loud, sound	半音量、扬声器、响亮、声音
+Waiting for the event store suite	正在等待事件存储套件
+Waiting for the snapshot subagent	正在等待快照子智能体
+What Capy follows in every thread	Capy 在每个线程中遵循的内容
+window-app, browser, app, desktop	窗口应用、浏览器、应用、桌面
+Write imported rows to the ledger	将导入行写入账本
+Your changes are kept in this tab	你的更改保留在此标签页
+Announce the deploy freeze in #eng	在 #eng 宣布部署冻结
+box-2, inbox, archive, tray, shelf	收件箱、归档、托盘、架子
+bubble-question, comment, feedback	气泡问号、评论、反馈
+Capy review passed with 0 findings	Capy 评审通过，0 个发现
+Channels Capy can read and post in	Capy 可读取和发帖的频道
+Checking expanded fix branch state	正在检查展开的修复分支状态
+Context ring flickers while typing	输入时上下文环闪烁
+Could not load repository settings	无法加载仓库设置
+Disconnect external subscriptions?	断开外部订阅？
+Disconnect Google Workspace OAuth?	断开 Google Workspace OAuth？
+Entra workload identity federation	Entra 工作负载身份联合
+Error rate exceeded 5% on checkout	结账错误率超过 5%
+Git runs with your own credentials	Git 使用你自己的凭据运行
+How code changes render in threads	代码更改在线程中的渲染方式
+iPhone 17 Pro added to this thread	iPhone 17 Pro 已添加到此线程
+layout-left-right, margin, padding	左右布局、外边距、内边距
+layout-top-bottom, margin, padding	上下布局、外边距、内边距
+Left out to fit the context window	为适应上下文窗口而省略
+Machine-server restart diagnostics	机器服务器重启诊断
+Managed through the billing portal	通过账单门户管理
+Model spend billed to Capy credits	模型支出计入 Capy 额度
+No automations match these filters	没有自动化匹配这些筛选
+No box chrome, grows with its text	无边框样式，随文本增长
+Open Capy links in the desktop app	在桌面应用中打开 Capy 链接
+Open the link from the email again	再次打开邮件中的链接
+Paste JSON payload or message text	粘贴 JSON 负载或消息文本
+Port thread board to new dashboard	将线程看板移植到新仪表板
+QR code for your authenticator app	身份验证器应用的二维码
+Retry backoff for the webhook lane	Webhook 通道的重试退避
+Retry budget for machine reconnect	机器重连的重试预算
+Roll out the billing page for Maya	为 Maya 推出账单页面
+Search threads, actions, settings…	搜索线程、操作、设置…
+Sends personal values to this host	将个人值发送到此主机
+Sent to this thread's machines now	立即发送到此线程的机器
+shield-check, security, protection	盾牌对勾、安全、保护
+Skills available to the automation	自动化可用的技能
+Slack origin badges on thread rows	线程行上的 Slack 来源徽章
+Testing final retained VM behavior	测试最终保留 VM 行为
+The audio tracks could not be read	无法读取音轨
+The Capy bot authors, no co-author	Capy 机器人署名，无共同作者
+The card shows the command it runs	卡片显示其运行的命令
+The file format version. Always 1.	文件格式版本。始终为 1。
+The folder shrinks before the name	文件夹在名称前收缩
+The Slack event that starts a run.	启动运行的 Slack 事件。
+The tree sits beside the open file	树位于打开的文件旁
+This device has no live stream yet	此设备尚无实时流
+This promotion was already claimed	此优惠已被领取
+This window holds no crash record.	此窗口没有崩溃记录。
+Thread view matrix, light and dark	线程视图矩阵，浅色和深色
+Uploads only the sessions you pick	仅上传你选择的会话
+Value, or leave empty to add later	值，或留空稍后添加
+Waiting for the machine to connect	正在等待机器连接
+When partner or promo credits land	当合作伙伴或促销额度到账时
+Your account authors, no co-author	你的账户署名，无共同作者
+A single line that runs out of room	一行放不下的单行文本
+Also snapshot smaller machine sizes	也快照更小的机器规格
+Any channel without its own mapping	没有自己映射的任意频道
+arrow-share-left, back, last, reply	左分享箭头、返回、上一个、回复
+Backfill the ledger on Capy credits	回填 Capy 额度账本
+bell, notification, activity, alert	铃铛、通知、活动、警报
+Block Party, the browser party game	Block Party，浏览器派对游戏
+Captains and threads in one sidebar	一个侧边栏中的队长和线程
+Check your connection and try again	检查连接后重试
+Checking report R-42 in the browser	正在浏览器中检查报告 R-42
+Checking VM capability policy types	正在检查 VM 能力策略类型
+circle-ban-sign, circle, block, ads	禁止标志、圆圈、阻止、广告
+Confirm dialog with a danger action	带危险操作的确认对话框
+Confirm event-triggered dock access	确认事件触发的机器坞访问
+Could not list files inside skills/	无法列出 skills/ 内的文件
+Count token readers in packages/web	统计 packages/web 中的令牌读取器
+Counting ledger rows across the gap	统计间隙中的账本行
+Credentials missing on this machine	此机器缺少凭据
+cross-medium, crossed medium, close	中叉、中叉号、关闭
+Delegate issues to Capy from Linear	从 Linear 将议题委托给 Capy
+Device offline, handed off to cloud	设备离线，已移交给云端
+Each trigger and its run shows here	每个触发器及其运行显示在此
+Engine side of the drive lazy front	云盘延迟前端的引擎侧
+Files in the project's repositories	项目仓库中的文件
+Findings carry their triage forward	发现携带其分类结果
+For new machines and snapshot bakes	用于新机器和快照烘焙
+Getting started in your first weeks	最初几周的上手
+Hand work to a Captain and its crew	将工作交给队长及其团队
+heart, like, health, life, favorite	心形、喜欢、健康、生活、收藏
+If it keeps happening, reach out to	如果持续发生，请联系
+Install Git for Windows to continue	安装 Windows 版 Git 以继续
+Its machines sign in with this role	其机器使用此角色登录
+Keep all work on our infrastructure	将所有工作保留在我们的基础设施上
+Keep awake while agents are running	智能体运行时保持唤醒
+Keeps chat, returns crew to Threads	保留聊天，将团队返回线程
+Machine time billed to Capy credits	机器时间计入 Capy 额度
+Offer letter for the staff engineer	给资深工程师的录用通知
+Open its working folder on this Mac	在此 Mac 上打开其工作文件夹
+Parse the importer's source formats	解析导入器的源格式
+Play a chime when a thread finishes	线程完成时播放提示音
+Plugins, skills and themes for Capy	Capy 的插件、技能和主题
+PR checklist blocks merge on red CI	PR 清单在 CI 失败时阻止合并
+Reading the organization's projects	正在读取组织的项目
+Ready for review: Test notification	准备评审：测试通知
+ReferenceError: btoa is not defined	ReferenceError: btoa is not defined
+Rollup reads the newest run per sha	汇总读取每个 sha 的最新运行
+SAML 2.0 Identity Provider Metadata	SAML 2.0 身份提供商元数据
+Saving recreates it from your draft	保存时从草稿重新创建
+Sends personal values to pool hosts	将个人值发送到池主机
+The audio is longer than 10 minutes	音频超过 10 分钟
+The GitHub event that starts a run.	启动运行的 GitHub 事件。
+The Linear event that starts a run.	启动运行的 Linear 事件。
+The plan step fits at laptop height	计划步骤适合笔记本高度
+The Sentry event that starts a run.	启动运行的 Sentry 事件。
+user-remove, people, person, member	移除用户、成员、人、成员
+Validating incident and final patch	正在验证事件和最终补丁
+When a subscription or key runs out	当订阅或密钥用完时
+Your organization is out of credits	你的组织额度已用完
+Your organization is ready to build	你的组织已准备好构建
+Add the staging Slack signing secret	添加预发布 Slack 签名密钥
+Another admin changed these settings	另一位管理员更改了这些设置
+arrow-rotate-clockwise, rotate-right	顺时针旋转箭头、向右旋转
+audio, music, playlist, musical-note	音频、音乐、播放列表、音符
+Beside other small settings controls	在其他小设置控件旁
+bubble-sparkle, message, like, heart	气泡闪光、消息、喜欢、心形
+Bullet list renders as one paragraph	项目符号列表渲染为一个段落
+Can't copy without changing the text	不更改文本就无法复制
+Capy can carry a thread to the cloud	Capy 可以将线程带到云端
+Capy works the issue like a teammate	Capy 像队友一样处理议题
+Change the list any time from GitHub	随时从 GitHub 更改列表
+Confirm it's you to make this change	确认是你本人以进行此更改
+Could not load auto-approve settings	无法加载自动批准设置
+Could not load organizations to join	无法加载可加入的组织
+Durable files available to every run	每次运行都可用的持久文件
+Each one is off until you turn it on	每个都默认关闭，直到你开启
+Fix double rounding in report totals	修复报告总计中的双重舍入
+For everyone without their own value	适用于没有自己值的所有人
+It reports back in the agent session	它在智能体会话中回报
+Ledger, importer and boot cache crew	账本、导入器和启动缓存团队
+No credit limit on this organization	此组织没有额度限制
+No pull requests match these filters	没有拉取请求匹配这些筛选
+Paid monthly to your referral wallet	每月支付到你的推荐钱包
+Pricing page trial length experiment	定价页试用时长实验
+Proxy parser: header smuggling sweep	代理解析器：请求头走私扫描
+Publish the CLI 0.6.0 release to npm	将 CLI 0.6.0 发布到 npm
+Read the listener registration order	读取监听器注册顺序
+Reconnect re-reads every mounted key	重连会重新读取每个已挂载密钥
+Refresh the pricing page screenshots	刷新定价页截图
+Remove the legacy pull mirror tables	移除旧版拉取镜像表
+Results: replace the confetti canvas	结果：替换五彩纸屑画布
+Runs checks and deployment workflows	运行检查和部署工作流
+Send this feedback to the Capy team?	将此反馈发送给 Capy 团队？
+shield-crossed, security, protection	盾牌叉号、安全、保护
+Ship desktop 0.9.4 on every platform	在所有平台发布桌面版 0.9.4
+Sidebar resize rail keyboard support	侧边栏调整栏键盘支持
+Snapshots rebuild on lockfile change	锁文件更改时重建快照
+speed-low, limit, speedometer, level	低速、限制、速度计、级别
+Spread usage across my subscriptions	将用量分散到我的订阅
+The $1 first week is on monthly only	$1 首周仅限月付
+The audio track could not be decoded	无法解码音轨
+The device could not run this action	设备无法运行此操作
+The machine loses access immediately	机器立即失去访问权限
+The mint answered for another target	铸造服务响应了另一个目标
+This promotion could not be redeemed	此优惠无法兑换
+Waiting for the bare-metal proof run	正在等待裸机验证运行
+When an auto-reload card is declined	当自动充值卡被拒绝时
+When someone joins your organization	当有人加入你的组织时
+Where the request_decision PRs stand	request_decision PR 的进展
+Add a repository to automatic reviews	将仓库添加到自动评审
+An unfinished commit writes this path	未完成的提交写入此路径
+Approve a machine asking to join Capy	批准请求加入 Capy 的机器
+aria-invalid paints the danger border	aria-invalid 绘制危险边框
+Ask to sign in when a thread needs it	线程需要时请求登录
+can not create stream from empty body	无法从空响应体创建流
+Can't connect, see Settings → Devices	无法连接，请查看 设置 → 设备
+Capture a failing run with tracing on	开启追踪捕获失败的运行
+Capy can’t tell where the secret ends	Capy 无法判断密钥在哪里结束
+Check your connection and start again	检查连接后重新开始
+Clickable badges gain hover and focus	可点击徽章获得悬停和聚焦
+Cloud machines need credits or a plan	云机器需要额度或套餐
+Code review is where most teams start	代码评审是大多数团队的起点
+Comments and updates wake this thread	评论和更新会唤醒此线程
+Connected through the capy GitHub App	通过 Capy GitHub 应用连接
+Delegate an issue to Capy from Linear	从 Linear 将议题委托给 Capy
+Determinate upload progress, 0 to 100	确定性上传进度，0 到 100
+Dock CLI on macOS, Linux, and Windows	macOS、Linux 和 Windows 上的 Dock CLI
+Edge-of-surface loading, layout-inert	表面边缘加载，布局惰性
+External tool servers agents can call	智能体可调用的外部工具服务器
+How Capy replies and listens in Slack	Capy 如何在 Slack 中回复和监听
+Ideate the crew onboarding experience	构思团队新手体验
+Inline links in new threads you start	你启动的新线程中的内联链接
+Inspecting upload asset commit and PR	正在检查上传资源的提交和 PR
+Keep all work on your infrastructure?	将所有工作保留在你的基础设施上？
+Link an issue, pull request or thread	关联议题、拉取请求或线程
+Linting backend compatibility changes	正在检查后端兼容性更改
+Lives in its thread until you save it	保存前仅存在于其线程中
+Marketing, account, and billing email	营销、账户和账单邮件
+Merge-conflict max thread age in days	合并冲突最大线程时长（天）
+Messages with this prefix are ignored	带有此前缀的消息会被忽略
+Nothing new for the person this round	本轮没有新内容给该用户
+Organization default model and effort	组织默认模型和推理强度
+progress-50, ideas, open, status, tas	进度 50、想法、打开、状态、任务
+progress-75, ideas, open, status, tas	进度 75、想法、打开、状态、任务
+Replies come back in the Slack thread	回复会回到 Slack 线程中
+Reviews and comments from listed bots	来自所列机器人的评审和评论
+Reviews that would have been included	本应包含的评审
+Revoke storage is full or unavailable	撤销存储已满或不可用
+Saved, type a new value to replace it	已保存，输入新值以替换
+server-2, storage, data, coins, money	服务器、存储、数据、硬币、金钱
+Set by your pick in the home composer	由你在首页输入框中的选择设置
+Shard the supabase-realtime join race	分片 supabase-realtime 加入竞态
+speed-high, limit, speedometer, level	高速、限制、速度计、级别
+Start again from the Capy desktop app	从 Capy 桌面应用重新开始
+Token fee, charged until Sep 10, 2026	令牌费用，收取至 2026 年 9 月 10 日
+Try again, or use Copy report instead	重试，或改用复制报告
+Use a passkey or an authenticator app	使用通行密钥或身份验证器应用
+Use your passkey to finish signing in	使用通行密钥完成登录
+Used for threads you start from Slack	用于你从 Slack 启动的线程
+Verify Expensely onboarding on device	在设备上验证 Expensely 新手引导
+Virtualize the pull request file tree	虚拟化拉取请求文件树
+Who changed what in this organization	谁在此组织中更改了什么
+You can change both in Settings later	稍后可在设置中更改两者
+Agent resumed computer use on this Mac	智能体在此 Mac 上恢复了电脑操作
+Audit the crew reports for merge words	审计团队报告中的合并词
+Backfill the staging metrics dashboard	回填预发布指标仪表板
+Bisect the listener registration order	二分查找监听器注册顺序
+Blocked, rotate the token to reconnect	已阻止，轮换令牌以重新连接
+Capy runs on plans you already pay for	Capy 运行在你已付费的套餐上
+Capy starts a thread from that message	Capy 从该消息启动线程
+Checking incident IDs and code history	正在检查事件 ID 和代码历史
+Checking repository state before edits	编辑前检查仓库状态
+Choose which pages show in the sidebar	选择侧边栏中显示的页面
+Custom image or gif for home dashboard	首页仪表板的自定义图片或 GIF
+Custom label, tag, and disabled option	自定义标签、标记和禁用选项
+Dark mode contrast on the usage charts	用量图表的深色模式对比度
+Each member connects their own account	每位成员连接自己的账户
+Edits land on your disk as they happen	编辑会实时写入你的磁盘
+Full repository name, e.g. owner/repo.	完整仓库名，例如 owner/repo。
+Guest balloon race in snapshot restore	快照恢复中的访客气球竞态
+Hugepage accounting underflow on pause	暂停时大页计数下溢
+lightbulb-glow, idea, reasoning, think	灯泡发光、想法、推理、思考
+Medium or High findings block approval	中或高严重度发现阻止批准
+Menu: draw the title scene in one pass	菜单：一次绘制标题场景
+Merge the latest base into this branch	将最新基础合并到此分支
+Not enough credits to wake the machine	额度不足，无法唤醒机器
+Paying it activates the plan's credits	付款后激活套餐额度
+Permanently revoke your access to Capy	永久撤销你对 Capy 的访问权限
+Private threads, projects and Captains	私有线程、项目和队长
+Re-render the tab strip in both themes	在两种主题下重新渲染标签栏
+Settings rows match their descriptions	设置行与其描述匹配
+Shown to teammates and used to sign in	对队友可见并用于登录
+Split the worker drain into two queues	将 worker 排空拆分为两个队列
+Square controls on the same size tiers	相同尺寸层级的方形控件
+The Captain's written view is put away	队长的书面视图已收起
+The file name shown on the attachment.	附件上显示的文件名。
+This promotion has no claims remaining	此优惠已无剩余名额
+Try again before setting up a provider	在配置提供商前重试
+Type checking review follow-up changes	正在类型检查评审后续更改
+Type the passphrase for the deploy key	输入部署密钥的密码短语
+user-add-right, people, person, member	添加用户、成员、人、成员
+Validating incident record and indexes	正在验证事件记录和索引
+vsock auth bypass on resumed sandboxes	恢复的沙箱上的 vsock 认证绕过
+What pressing ⌥/Alt+Enter does mid-run	运行中按 ⌥/Alt+Enter 的作用
+You can invite people later either way	无论哪种方式，稍后都可以邀请成员
+Actions for personal Linear read access	个人 Linear 读取权限的操作
+Agent tools for issues: read and update	议题的智能体工具：读取和更新
+All optional, and all in Settings later	全部可选，稍后都在设置中
+Approve the AWS sign-in in your browser	在浏览器中批准 AWS 登录
+arrow-inbox, download, file, down, save	收件箱箭头、下载、文件、向下、保存
+arrow-split-up, rules, direction, split	上分叉箭头、规则、方向、拆分
+Assumes the role once with a test token	使用测试令牌承担一次角色
+Automatic reviews on your pull requests	对你拉取请求的自动评审
+Bare, up chevron, sits on a bottom edge	裸上箭头，位于底部边缘
+Block Party screens smooth and playable	Block Party 屏幕流畅可玩
+Captains v2 and a smoother, faster Capy	队长 v2 和更流畅、更快的 Capy
+Capy works in the repositories you pick	Capy 在你选择的仓库中工作
+Checking shared capability policy types	正在检查共享能力策略类型
+Claude plan usage and OIDC cloud access	Claude 套餐用量和 OIDC 云访问
+Connect tools and services Capy can use	连接 Capy 可用的工具和服务
+Create a project from your repositories	从你的仓库创建项目
+Encrypted at rest and masked once saved	静态加密，保存后掩码显示
+Follows project or organization default	遵循项目或组织默认值
+From the Google Cloud console dashboard	来自 Google Cloud 控制台仪表板
+Grant it only the roles the agent needs	仅授予智能体需要的角色
+Its machines sign in with this identity	其机器使用此身份登录
+Its replies also post to a Slack thread	其回复也会发布到 Slack 线程
+Linux window, sign-in, and update fixes	Linux 窗口、登录和更新修复
+Machine-server restart hangs on staging	机器服务器重启在预发布环境挂起
+My default for new threads and Captains	我新建线程和队长的默认值
+No live stream for this phone right now	此手机目前没有实时流
+Open pull requests and sync attribution	打开拉取请求并同步归属
+Past this, model usage is pay as you go	超过后，模型用量按量付费
+Plugins and MCP servers on for everyone	对所有人开启的插件和 MCP 服务器
+Profile cold boot of the machine server	分析机器服务器的冷启动
+Read-only Vercel Remote Cache for turbo	用于 turbo 的只读 Vercel 远程缓存
+Region and machine size for new threads	新线程的区域和机器规格
+Repository access for this organization	此组织的仓库访问权限
+Reproduce the reconnect race under load	在负载下复现重连竞态
+Run limit, pin, folders, tags and Slack	运行限制、置顶、文件夹、标签和 Slack
+Running retained VM compatibility tests	正在运行保留 VM 兼容性测试
+Runs start their thread in this project	运行在此项目中启动其线程
+Set up a shared workspace for your team	为你的团队设置共享工作区
+Set up an authenticator app to continue	设置身份验证器应用以继续
+Ship OTLP exporter sidecars for workers	为 worker 提供 OTLP 导出器边车
+Showing the last loaded billing details	显示最后加载的账单详情
+Spacing under the header looks off here	此处标题下方的间距看起来不对
+speed-middle, limit, speedometer, level	中速、限制、速度计、级别
+Start again after changing the settings	更改设置后重新开始
+Storage: snapshot key reuse across orgs	存储：跨组织复用快照密钥
+Testing final VM capability negotiation	测试最终 VM 能力协商
+The file is too large to read its audio	文件过大，无法读取其音频
+The formatted text may contain a secret	格式化文本可能包含密钥
+The glyph follows the size's icon token	图标遵循尺寸的图标令牌
+The same rows anchored to a right click	相同的行锚定到右键点击
+The settings lists' shared loading card	设置列表的共享加载卡片
+The user sent feedback to the Capy team	用户向 Capy 团队发送了反馈
+They join with one click from the email	他们通过邮件一键加入
+This badge should use the accent colour	此徽章应使用强调色
+This request went to an invalid address	此请求发往了无效地址
+Token efficiency and one Needs you card	令牌效率和一张“需要你处理”卡片
+Used when the issue's team has no route	当议题的团队没有路由时使用
+Validating final review follow-up patch	正在验证最终评审后续补丁
+What pressing ⌘/Ctrl+Enter does mid-run	运行中按 ⌘/Ctrl+Enter 的作用
+What should the changelog headline say?	更新日志标题应该写什么？
+Which deck should the staging test use?	预发布测试应使用哪个演示文稿？
+xs 16 and sm 24, the image edge to edge	xs 16 和 sm 24，图片边到边
+Add a retry budget to the webhook sender	为 Webhook 发送器添加重试预算
+Allow it in this site's browser settings	在此站点的浏览器设置中允许
+Branch to check out for this repository.	此仓库要检出的分支。
+Cancelling the combined sign-in terminal	正在取消合并登录终端
+canvas-grid, design, app-icon, blueprint	画布网格、设计、应用图标、蓝图
+Checking backend capability policy types	正在检查后端能力策略类型
+Checking expanded capability policy diff	正在检查展开的能力策略差异
+Choose how to set up your next workspace	选择如何设置你的下一个工作区
+deep-search, deep-research, focus-search	深度搜索、深度研究、聚焦搜索
+Device is offline, showing the last read	设备离线，显示上次读取内容
+Dropped-event panel gap since 2026-07-30	自 2026-07-30 起的丢弃事件面板缺口
+Each on its own branch, ready for review	各自在自己的分支上，准备评审
+Every Claude subscription on this thread	此线程上的每个 Claude 订阅
+Formatting expanded VM capability policy	正在格式化展开的 VM 能力策略
+GitHub did not complete the installation	GitHub 未完成安装
+Grep the stacking tokens across packages	在各包中搜索堆叠令牌
+HashiCorp Vault JWT auth, no keys stored	HashiCorp Vault JWT 认证，不存储密钥
+Label pairs with any control via htmlFor	标签通过 htmlFor 与任意控件配对
+Machine is asleep, showing the last read	机器休眠，显示上次读取内容
+Make this card match the overlay surface	让此卡片匹配浮层表面
+Masked until revealed, copies either way	显示前掩码，两种方式都可复制
+MCP servers this version adds or removes	此版本添加或移除的 MCP 服务器
+Move billing exports onto the new ledger	将账单导出迁移到新账本
+Moves this thread and its billing to you	将此线程及其账单转移给你
+Not in Explore, copies people added stay	不在探索中，他人添加的副本保留
+Pressable rows driven by hover and focus	由悬停和聚焦驱动的可按下行
+Rerun the soak test on the patched build	在修补后的构建上重新运行浸泡测试
+Reviewing generic compatibility fix diff	正在评审通用兼容性修复差异
+Rotate the Stripe webhook signing secret	轮换 Stripe Webhook 签名密钥
+Save as your default for threads you own	保存为你拥有的线程的默认值
+The connection was closed by the server.	连接被服务器关闭。
+The digit on the chosen option of an ask	请求所选选项上的数字
+This workspace will have no repositories	此工作区将没有仓库
+Try again to disconnect Google Workspace	重试断开 Google Workspace
+Turn on zero data retention models only?	仅开启零数据保留模型？
+Upgrade Node to 24.22 in the VM template	将 VM 模板中的 Node 升级到 24.22
+Waiting for the desktop build to publish	正在等待桌面构建发布
+Waking the machine and preparing the app	正在唤醒机器并准备应用
+What Capy got done for this organization	Capy 为此组织完成的工作
+When a computer is added to your account	当有电脑添加到你的账户时
+When the URL stops accepting the upload.	当 URL 停止接受上传时。
+Where this project lives on your devices	此项目在你设备上的位置
+Work group with folded batches, expanded	带折叠批次的工作组，已展开
+You won't be able to view this key again	你将无法再次查看此密钥
+A revoked device no longer shares folders	已撤销的设备不再共享文件夹
+Available to every thread in this project	此项目中的每个线程都可用
+Billing details are unavailable right now	账单详情目前不可用
+Checking dependency and tool availability	正在检查依赖和工具可用性
+Chip-height, for inline sentence controls	标签高度，用于行内句子控件
+Comparing panel totals against the ledger	正在将面板总计与账本比较
+Connected accounts, workspaces, and tools	已连接账户、工作区和工具
+Copy the link and open it in your browser	复制链接并在浏览器中打开
+Digest sections follow the standing order	摘要部分遵循固定顺序
+dot-grid-1x3-horizontal, menu, drag, grab	水平点阵、菜单、拖动、抓取
+Draft a reply to Acme about nightly syncs	起草给 Acme 关于夜间同步的回复
+Event store suite on the reconnect branch	重连分支上的事件存储套件
+fetch cannot send an HTTP upgrade request	fetch 无法发送 HTTP 升级请求
+File each run's thread into these folders	将每次运行的线程归入这些文件夹
+Formatting final compatibility adjustment	正在格式化最终兼容性调整
+How you confirm it's you when you sign in	登录时如何确认是你本人
+If it wasn't you, we'll lock your account	如果不是你，我们将锁定你的账户
+Inspecting final diff before pull request	提交拉取请求前检查最终差异
+It signs in with your passkey from now on	从现在起使用你的通行密钥登录
+Lobby: stop relayout on every player join	大厅：停止每次玩家加入时重新布局
+megaphone, loud, speak, promote, feedback	扩音器、响亮、说话、推广、反馈
+Name new threads from their first message	根据首条消息命名新线程
+Nothing billed by Capy in selected period	所选时段内 Capy 未计费
+Push is not configured on this deployment	此部署未配置推送
+Re-running compatibility regression tests	正在重新运行兼容性回归测试
+Reconnect telemetry over keepalive frames	通过保活帧重连遥测
+Reviewing formatted compatibility changes	正在评审格式化的兼容性更改
+Running full checks for capability policy	正在运行能力策略的完整检查
+Runs when any of these conditions are met	满足任一条件时运行
+Scan the code with your authenticator app	使用身份验证器应用扫描代码
+SCO-1202 is blocked on the simulator pool	SCO-1202 被模拟器池阻塞
+Select all matching writable repositories	选择所有匹配的可写仓库
+Select only models served by Capy credits	仅选择由 Capy 额度提供的模型
+Short imperative description of the task.	任务的简短祈使描述。
+Split the importer into parser and writer	将导入器拆分为解析器和写入器
+This page has unsaved configuration edits	此页面有未保存的配置编辑
+This promotion belongs to another account	此优惠属于另一个账户
+Too many dry-run tests, try again shortly	试运行测试过多，请稍后重试
+Tracing upload asset introduction history	追踪上传资源引入历史
+trash-can, delete, remove, garbage, waste	垃圾桶、删除、移除、垃圾、废弃物
+Waiting on deploy production's final step	正在等待部署生产的最后一步
+WebCodecs is not available in this worker	此 worker 中不可用 WebCodecs
+xs, sm, base, plus inherit inside buttons	xs、sm、base，按钮内加 inherit
+A version still in history holds this name	历史中仍存在的版本占用此名称
+Actions for personal Linear priority edits	个人 Linear 优先级编辑的操作
+Another task is still controlling this Mac	另一个任务仍在控制此 Mac
+arrow-split-right, rules, direction, split	右分叉箭头、规则、方向、拆分
+Available in every project, or only in one	在所有项目中可用，或仅在一个项目中
+Before Capy reads Slack as you in a thread	在 Capy 以你的身份在线程中读取 Slack 之前
+Capy is still trying to start your machine	Capy 仍在尝试启动你的机器
+Checking which repositories Capy can reach	正在检查 Capy 可访问的仓库
+Clone, push, and open pull requests as you	以你的身份克隆、推送和打开拉取请求
+Close Captain settings and open them again	关闭队长设置并重新打开
+cross-small, crossed small, delete, remove	小叉、小叉号、删除、移除
+devices, macbook, iphone, phone, connected	设备、MacBook、iPhone、手机、已连接
+Enter the code from your authenticator app	输入身份验证器应用中的验证码
+Every thread uses one organization account	每个线程使用一个组织账户
+eye-open, show, see, reveal, look, visible	睁眼、显示、看见、揭示、看、可见
+Finish saving your changes before enabling	启用前完成保存更改
+Fix the errors in this draft, then save it	修复此草稿中的错误，然后保存
+Formatting final capability policy changes	正在格式化最终能力策略更改
+Formatting review follow-up clarifications	正在格式化评审后续澄清
+Inspecting PR ownership and stated purpose	正在检查 PR 归属和声明目的
+Instructions Capy uses when a task matches	任务匹配时 Capy 使用的指令
+Investigate the 3 a.m. ClickHouse timeouts	调查凌晨 3 点的 ClickHouse 超时
+Invoices may take up to 24 hours to appear	发票最多可能需要 24 小时才会出现
+Its machines get a token for this audience	其机器获得此受众的令牌
+Machine unavailable, showing the last read	机器不可用，显示上次读取内容
+Measure stacking context depth per surface	测量每个表面的堆叠上下文深度
+Members who can see this drive can open it	能看到此云盘的成员可以打开它
+Model connections and pull request reviews	模型连接和拉取请求评审
+more merged PRs a week after adopting Capy	采用 Capy 后每周多合并的 PR
+Move billing to the ledger schema on Codex	在 Codex 上将账单迁移到账本模式
+No session file is read until you allow it	在你允许之前不会读取会话文件
+Pick the first-review and follow-up levels	选择首次评审和后续评审层级
+Ran on your own plans and keys, not billed	使用你自己的套餐和密钥运行，不计费
+Re-running retained VM compatibility tests	正在重新运行保留 VM 兼容性测试
+Ready to merge hides pulls with red checks	“可合并”会隐藏检查失败的 PR
+removal not yet confirmed by this computer	此电脑尚未确认移除
+Replies require @Capy or an unmute command	回复需要 @Capy 或取消静音命令
+Reviewing formatted capability policy diff	正在评审格式化的能力策略差异
+The chip takes the button's own text color	标签使用按钮自身的文字颜色
+This preview couldn't be reached right now	此预览目前无法访问
+Toast stacking regression on mixed heights	混合高度下的提示堆叠回归
+Toast stacking rides sonner's height clamp	提示堆叠依赖 sonner 的高度限制
+Unlocks with your first full-price payment	首次全价付款后解锁
+Unsupported patch format, showing raw text	不支持的补丁格式，显示原始文本
+user-settings, people, person, member, cog	用户设置、成员、人、成员、齿轮
+What Capy reads and sends to find sessions	Capy 查找会话时读取和发送的内容
+You won't be able to view this token again	你将无法再次查看此令牌
+A component received props it cannot render	组件收到了无法渲染的 props
+Add detail, links, and what done looks like	添加细节、链接和完成标准
+arrow-left-right, sort 2, switch horizonatl	左右箭头、排序 2、水平切换
+arrow-right-left, sort 1, switch horizontal	右左箭头、排序 1、水平切换
+arrow-rotate-counter-clockwise, rotate-left	逆时针旋转箭头、向左旋转
+bell-off, notification off, activity, alert	铃铛关闭、通知关闭、活动、警报
+Bound the socket handshake, machine rebuilt	限制套接字握手，机器已重建
+Building shared policy and checking backend	正在构建共享策略并检查后端
+Checking final incident and patch integrity	正在检查最终事件和补丁完整性
+Constant width, icon and description always	固定宽度，始终显示图标和描述
+Could not reach Capy, check your connection	无法连接 Capy，请检查网络连接
+Docks are not enabled for this organization	此组织未启用机器坞
+edit-small-1, box, pencil, pen, write, draw	编辑小号、方框、铅笔、笔、书写、绘制
+Event store window read walks the wrong way	事件存储窗口读取方向错误
+Every thread in the organization can use it	组织中的每个线程都可以使用
+Every thread uses its creator's own account	每个线程使用其创建者自己的账户
+exclamation-triangle, error, warning, alert	感叹号三角、错误、警告、警报
+Generalize optional VM capability fallbacks	泛化可选 VM 能力回退
+IAM roles with web identity, no keys stored	带 Web 身份的 IAM 角色，不存储密钥
+Inspecting upload asset PR review rationale	正在检查上传资源 PR 评审理由
+iOS and Android cloud devices for the agent	供智能体使用的 iOS 和 Android 云设备
+Its machines log in to Vault with this role	其机器使用此角色登录 Vault
+Match top-level messages, replies, or both.	匹配顶层消息、回复或两者。
+Reach this thread's machines when it starts	线程启动时触达其机器
+Release trains, hotfixes, and the changelog	发布列车、热修复和更新日志
+Testing final capability policy integration	测试最终能力策略集成
+Testing generic VM capability advertisement	测试通用 VM 能力通告
+The Capy model this ID names on the gateway	此 ID 在网关上指定的 Capy 模型
+The desktop did not answer after 6 attempts	桌面在 6 次尝试后未响应
+The label comes off every issue that has it	标签会从所有带有它的议题上移除
+This preview link is invalid or has expired	此预览链接无效或已过期
+Thread board reads the dashboard projection	线程看板读取仪表板投影
+Tool failed; see the settled program result	工具失败；请查看已结算的程序结果
+Type checking backend compatibility changes	正在类型检查后端兼容性更改
+Used for threads started from Linear issues	用于从 Linear 议题启动的线程
+Viewing and agent input on this Mac stopped	此 Mac 上的查看和智能体输入已停止
+Watching #releases for the 2.4 announcement	正在关注 #releases 的 2.4 公告
+When someone invites you to an organization	当有人邀请你加入组织时
+Workspace move to cloud fails after restore	恢复后工作区迁移到云端失败
+Bound the socket handshake, machine replaced	限制套接字握手，机器已更换
+Capy sent a response this app could not read	Capy 发送了此应用无法读取的响应
+check-circle-2, done, confirm, save, success	对勾圆圈、完成、确认、保存、成功
+circle-questionmark, faq, help, questionaire	问号圆圈、FAQ、帮助、问卷
+Diff worker pool sizing on low-core machines	低核心机器上的差异 worker 池规模
+Every claim for this promotion has been used	此优惠的所有名额已用完
+Fallback on the muted fill, never the accent	回退到弱化填充，绝不用强调色
+First review only, when a pull request opens	仅首次评审，在拉取请求打开时
+Fix the composer losing drafts on tab switch	修复切换标签页时输入框丢失草稿
+gauge, tachometer, performance, speed, scale	仪表、转速表、性能、速度、规模
+Highest intelligence, most thorough coverage	最高智能，最全面覆盖
+Lint and type-check every branch capy pushes	对 Capy 推送的每个分支进行 lint 和类型检查
+Match human messages, bot messages, or both.	匹配人工消息、机器人消息或两者。
+Open Capy links in the installed desktop app	在已安装的桌面应用中打开 Capy 链接
+Plugins and MCP servers you connect yourself	你自己连接的插件和 MCP 服务器
+Reload or update Capy to answer this request	重新加载或更新 Capy 以响应此请求
+Repeated status reads inside an open program	打开程序内的重复状态读取
+Reported by the device each time it connects	设备每次连接时报告
+Revalidating incident indexes and formatting	正在重新验证事件索引并格式化
+Rules and files Capy follows on every review	Capy 每次评审遵循的规则和文件
+Shown while value is "". Defaults to Select.	值为 "" 时显示。默认为“选择”。
+Sign out, then sign in with SSO to reconnect	退出登录，然后使用 SSO 登录以重新连接
+Start a workspace for your team and projects	为你的团队和项目启动工作区
+Starts when you finish setup, no card needed	完成配置后开始，无需银行卡
+The engine the browser omnibox searches with	浏览器地址栏搜索使用的引擎
+The Failure row on this page has the details	此页面上的“失败”行有详细信息
+The machines you paired to this organization	你配对到此组织的机器
+The prefix on every tool name the model sees	模型看到的每个工具名称的前缀
+This paste is too large to check for secrets	粘贴内容过大，无法检查密钥
+When an open pull request becomes conflicted	当打开的拉取请求发生冲突时
+Wire Stripe webhooks into the billing worker	将 Stripe Webhook 接入账单 worker
+Workload Identity Federation, no keys stored	工作负载身份联合，不存储密钥
+You choose which repositories Capy can reach	你选择 Capy 可访问的仓库
+Your last saved settings will stay in effect	你上次保存的设置将继续生效
++$217 headroom for full 6-system verification	+$217 用于完整 6 系统验证的余量
+A second factor on top of every other sign-in	在其他所有登录方式之上的第二因素
+Any vendor that trusts a custom OIDC provider	任何信任自定义 OIDC 提供商的供应商
+Board: batch block sprites into one draw call	看板：将方块精灵批处理为一次绘制调用
+Commit identity, signatures, and branch names	提交身份、签名和分支名称
+Credentials that act as you or a service user	以你或服务用户身份行事的凭据
+Determines the markup language of the output.	确定输出的标记语言。
+Encrypted and never shown in the conversation	已加密，绝不在对话中显示
+File changed, your edits are kept in this tab	文件已更改，你的编辑保留在此标签页
+Follows your web default unless you change it	除非你更改，否则遵循网页默认
+Input tokens, cache reads and writes included	输入令牌，包含缓存读写
+Inspecting PR compatibility review discussion	正在检查 PR 兼容性评审讨论
+It will appear once Capy syncs it from GitHub	Capy 从 GitHub 同步后会显示
+Its machines sign in as this app registration	其机器以此应用注册身份登录
+Machine minutes that would have been included	本应包含的机器分钟
+Only manual reviews paid by this organization	仅由此组织支付的手动评审
+Out of Capy credits. Add credits to continue.	Capy 额度已用完。充值以继续。
+Past this, reviews are paid from your credits	超过后，评审从你的额度支付
+Refuses new threads until a dock is available	在有可用机器坞前拒绝新线程
+Repositories, pull requests, and your account	仓库、拉取请求和你的账户
+Review pull requests from forks automatically	自动评审来自分叉的拉取请求
+Sign in with the email this offer was sent to	使用此优惠发送到的邮箱登录
+square-behind-square-1, copy 1, layers, pages	叠放方块、复制 1、图层、页面
+square-behind-square-2, copy 2, layers, pages	叠放方块、复制 2、图层、页面
+Subagents and the full GPT-6 context on Codex	Codex 上的子智能体和完整 GPT-6 上下文
+The billing below is for another organization	以下账单属于另一个组织
+The connected plan doesn't include this model	已连接的套餐不包含此模型
+The key acts with its principal's live access	密钥以其主体的实时访问权限行事
+This message could not be encoded for sending	此消息无法编码发送
+This page has unsaved script or command edits	此页面有未保存的脚本或命令编辑
+Timed out after 30s waiting for the 3DS frame	等待 3DS 框架 30 秒后超时
+Added to your themes and picked on this device	已添加到你的主题并在此设备上选用
+Archive instead keeps the history and the crew	归档则保留历史和团队
+Check capy-demo onboarding on iPhone and Pixel	在 iPhone 和 Pixel 上检查 capy-demo 新手引导
+circle-info, info circle, tooltip, information	信息圆圈、信息圆圈、工具提示、信息
+Copilot disconnected, reconnect it in Settings	Copilot 已断开，请在设置中重新连接
+Crew rules: one model route for every subagent	团队规则：每个子智能体使用同一模型路由
+Effective value with the scope tag; ruling 232	带范围标签的有效值；裁决 232
+Include messages from bots. Defaults to false.	包含来自机器人的消息。默认为 false。
+Issues board, Drive editing, and a faster Capy	议题看板、云盘编辑和更快的 Capy
+Lowest cost, flags only high-confidence issues	最低成本，仅标记高置信度问题
+Only organization admins can rotate these keys	只有组织管理员可以轮换这些密钥
+Open a window, or start hidden in the menu bar	打开窗口，或在菜单栏中隐藏启动
+Plugins, skills, and templates, listed by Capy	Capy 列出的插件、技能和模板
+Preselected when you start a thread or Captain	启动线程或队长时预选
+Press Enter after the text. Defaults to false.	文本后按 Enter。默认为 false。
+Selected gets the inset fill and hairline ring	选中项获得内嵌填充和细线环
+Service users and keys for programmatic access	用于程序化访问的服务用户和密钥
+Shell commands to run for this hook, in order.	此钩子按顺序运行的 Shell 命令。
+Size the diff worker pool from available cores	根据可用核心数设置差异 worker 池大小
+The app registration's application (client) ID	应用注册的应用程序（客户端）ID
+The app stopped rendering. Reload to continue.	应用停止渲染。重新加载以继续。
+The code appears here once that device answers	设备响应后验证码会显示在此
+The directory (tenant) ID from Microsoft Entra	来自 Microsoft Entra 的目录（租户）ID
+The one thing to do about it, in one sentence.	用一句话说明要做的唯一一件事。
+Themes you made and whether they're in Explore	你制作的主题以及是否在探索中
+Two-step verification deadline for this member	此成员的两步验证截止时间
+Using Capy's workspace, billed to Capy credits	使用 Capy 的工作区，计入 Capy 额度
+Verify with your authenticator app to continue	使用身份验证器应用验证以继续
+Walk onboarding on Android and a second iPhone	在 Android 和另一台 iPhone 上走新手引导
+Weekday heatmap, arrow keys move between cells	工作日热力图，方向键在单元格间移动
+When partner credits are waiting to be claimed	当合作伙伴额度等待领取时
+Which suites should run on the release branch?	发布分支上应运行哪些套件？
+You won't hear about a computer you didn't add	你不会收到未添加的电脑的通知
+Your changes to this memory haven’t been saved	你对此记忆的更改尚未保存
+A cloud access token is missing on this machine	此机器缺少云访问令牌
+A short line under the value, such as a change.	值下方的一行简短文字，例如变化。
+A token Capy sends as a header on every request	Capy 每次请求作为请求头发送的令牌
+Akhil Gupta took over the thread from Maya Chen	Akhil Gupta 从 Maya Chen 接管了线程
+Automatic review defaults for this organization	此组织的自动评审默认值

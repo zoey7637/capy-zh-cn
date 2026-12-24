@@ -1,0 +1,599 @@
+Connect Paper	连接 Paper
+Connect Slack	连接 Slack
+Copy to Drive	复制到云盘
+Couldn't load	无法加载
+Creating goal	正在创建目标
+Credit offers	额度优惠
+Credits added	已添加额度
+Current setup	当前配置
+Dashed circle	虚线圆圈
+Default model	默认模型
+Delete column	删除列
+Delete folder	删除文件夹
+Delete thread	删除线程
+Deleted label	已删除标签
+Deleted state	已删除状态
+Device access	设备访问
+Device denied	设备被拒绝
+Discovery URL	发现 URL
+Dismiss offer	忽略优惠
+Dismiss setup	忽略配置
+Documentation	文档
+Draft actions	草稿操作
+Drive history	云盘历史
+Drive is full	云盘已满
+drive storage	云盘存储
+Drive storage	云盘存储
+Editable file	可编辑文件
+Editing image	正在编辑图片
+Editing theme	正在编辑主题
+Email changed	邮箱已更改
+Enter a value	输入值
+Error excerpt	错误摘录
+Event history	事件历史
+example token	示例令牌
+Existing role	现有角色
+Explore types	探索类型
+Filter drives	筛选云盘
+Filter issues	筛选议题
+Filter skills	筛选技能
+Fully claimed	已全部认领
+Galaxy Purple	星河紫
+Go to Explore	前往探索
+Go to threads	前往线程
+grant command	授权命令
+Has relations	有关联
+Hide comments	隐藏评论
+Hide keyboard	隐藏键盘
+Image opacity	图片不透明度
+Input opacity	输入框不透明度
+Invalid input	无效输入
+Invited email	受邀邮箱
+Issue actions	议题操作
+Kickback tier	返利层级
+Label changed	标签已更改
+Label removed	标签已移除
+Labeled input	带标签输入框
+left the crew	离开了团队
+Limit reached	已达上限
+Linear issues	Linear 议题
+Listing ports	正在列出端口
+Listing tools	正在列出工具
+Loading diffs	正在加载差异
+Loading docks	正在加载机器坞
+Loading files	正在加载文件
+Loading goals	正在加载目标
+Loading model	正在加载模型
+Loading offer	正在加载优惠
+Loading rules	正在加载规则
+lock, private	锁、私有
+Low and above	低及以上
+Manual invoke	手动调用
+Markdown view	Markdown 视图
+MCP & plugins	MCP 与插件
+Memory detail	记忆详情
+Menu bar item	菜单栏项
+Merge capy#12	合并 capy#12
+Metadata file	元数据文件
+Model default	模型默认
+More settings	更多设置
+Move to cloud	迁移到云端
+Nano Banana 2	Nano Banana 2
+New promotion	新推广
+No builds yet	尚无构建
+No events yet	尚无事件
+No labels yet	尚无标签
+No themes yet	尚无主题
+Not built yet	尚未构建
+Not confirmed	未确认
+Not connected	未连接
+Not published	未发布
+Notifications	通知
+Numbered list	编号列表
+Older version	旧版本
+On an overlay	在浮层上
+On the window	在窗口上
+One-off picks	一次性选择
+One-time code	一次性验证码
+Open files in	打开文件于
+Open settings	打开设置
+Organizations	组织
+OSS allowance	开源额度
+Other devices	其他设备
+Pair a device	配对设备
+Previous item	上一项
+Previous page	上一页
+Previous turn	上一轮
+Progress edge	进度边缘
+Progress ring	进度环
+Project scope	项目范围
+Provider card	提供商卡片
+Pull requests	拉取请求
+Reacting with	回应了
+Reading table	读取表格
+Reading theme	读取主题
+Receipt email	收据邮箱
+referral link	推荐链接
+Referral link	推荐链接
+REL-41 report	REL-41 报告
+Remove device	移除设备
+Remove header	移除请求头
+Removed phone	已移除手机
+Rename folder	重命名文件夹
+Rename thread	重命名线程
+Reported back	已回报
+Resource name	资源名称
+Restore panes	恢复窗格
+Retry loading	重试加载
+Review effort	评审工作量
+Revoke device	撤销设备
+Same model as	相同模型
+Sample script	示例脚本
+Sapphire Blue	蓝宝石
+Saving memory	正在保存记忆
+Saving plugin	正在保存插件
+Search engine	搜索引擎
+Search issues	搜索议题
+Search labels	搜索标签
+Search models	搜索模型
+Search people	搜索成员
+Search skills	搜索技能
+Secondary app	辅助应用
+Select method	选择方式
+Service users	服务用户
+Share preview	分享预览
+Show findings	显示发现
+Show keyboard	显示键盘
+Sidebar pages	侧边栏页面
+Sign in again	重新登录
+Signed grants	已签名授权
+Skip the test	跳过测试
+Slack channel	Slack 频道
+slowest frame	最慢帧
+Snapshots off	快照已关闭
+Sortable list	可排序列表
+Still missing	仍然缺失
+Stop watching	停止关注
+Strikethrough	删除线
+Subscriptions	订阅
+Table actions	表格操作
+Theme created	已创建主题
+Thread status	线程状态
+Thread titles	线程标题
+Unlink thread	取消关联线程
+Update branch	更新分支
+Update needed	需要更新
+Updated label	已更新标签
+Updated state	已更新状态
+Updated todos	已更新待办
+Updating goal	正在更新目标
+Upload failed	上传失败
+Usage balance	用量余额
+Vault address	Vault 地址
+View all asks	查看所有请求
+Waves 4 and 5	第 4 和第 5 波
+What happened	发生了什么
+Where it runs	运行位置
+Windows Large	Windows 大型
+Windows Ultra	Windows 超大型
+With shortcut	带快捷键
+Word document	Word 文档
+Worktree base	工作树基础
+Write objects	写入对象
+Your API keys	你的 API 密钥
+a Slack thread	一个 Slack 线程
+Access request	访问请求
+Access updated	访问权限已更新
+Action popover	操作弹出框
+Add connection	添加连接
+Add MCP server	添加 MCP 服务器
+Add subscriber	添加订阅者
+Add to Captain	添加到队长
+Add to comment	添加到评论
+Agent settings	智能体设置
+Allowed routes	允许的路由
+Any automation	任意自动化
+Archive thread	归档线程
+Authentication	认证
+AWS access key	AWS 访问密钥
+Back to issues	返回议题
+Back to models	返回模型
+Bake snapshots	烘焙快照
+Billed by Capy	由 Capy 计费
+Blank textarea	空文本域
+books, library	书籍、图书馆
+Breakdown view	明细视图
+Build snapshot	构建快照
+Cancel editing	取消编辑
+Captain tokens	队长令牌
+Capy connected	Capy 已连接
+Capy token fee	Capy 令牌费用
+Chat text size	聊天文字大小
+Chat with Capy	与 Capy 聊天
+Checking CI on	正在检查 CI 于
+Checking types	正在检查类型
+Claude Fable 5	Claude Fable 5
+Code font size	代码字体大小
+concurrent RAM	并发内存
+Connect GitHub	连接 GitHub
+Connect Linear	连接 Linear
+Context window	上下文窗口
+Copy this code	复制此代码
+Create API key	创建 API 密钥
+Created folder	已创建文件夹
+Credit sources	额度来源
+Default branch	默认分支
+Default models	默认模型
+Delete account	删除账户
+Delete threads	删除线程
+Deleted folder	已删除文件夹
+Deleting label	正在删除标签
+Deleting state	正在删除状态
+Device offline	设备离线
+Diff selection	差异选择
+Disabled color	禁用颜色
+Drawing visual	正在绘制可视化
+Either happens	任一发生
+Email receipts	邮件收据
+EmptyBodyError	空响应体错误
+Enabled issues	已启用议题
+Ended the turn	结束了本轮
+Enter behavior	回车行为
+Est. API value	预估 API 价值
+Feedback loops	反馈循环
+Filter members	筛选成员
+Filter threads	筛选线程
+filter-1, sort	筛选、排序
+Find a channel	查找频道
+Find in checks	在检查中查找
+Focus composer	聚焦输入框
+Focus terminal	聚焦终端
+Folder options	文件夹选项
+For 15 minutes	15 分钟内
+Frozen preview	冻结预览
+Git fetch edge	Git fetch 边缘
+GitHub Copilot	GitHub Copilot
+Go to projects	前往项目
+Google API key	Google API 密钥
+group-1, users	分组、用户
+Has sub-issues	有子议题
+Hidden folders	隐藏文件夹
+How to connect	如何连接
+Human feedback	人工反馈
+Icon and color	图标和颜色
+Image delivery	图片传输
+Import history	导入历史
+Inherited menu	继承菜单
+Invite members	邀请成员
+Is a sub-issue	是子议题
+JSON Web Token	JSON Web Token
+Keep it shared	保持共享
+Last connected	上次连接
+Linear API key	Linear API 密钥
+Listed folders	已列出文件夹
+Loading device	正在加载设备
+Loading drives	正在加载云盘
+Loading GitHub	正在加载 GitHub
+Loading guides	正在加载指南
+Loading issues	正在加载议题
+Loading labels	正在加载标签
+Loading limits	正在加载限制
+Loading memory	正在加载记忆
+Loading plugin	正在加载插件
+Loading review	正在加载评审
+Loading skills	正在加载技能
+Machine filter	机器筛选
+Machine memory	机器记忆
+Made with Capy	用 Capy 制作
+mailbox, inbox	邮箱、收件箱
+Mark as unread	标记为未读
+Match reaction	匹配表情回应
+Matching files	匹配文件
+Member threads	成员线程
+Memory actions	记忆操作
+Memory library	记忆库
+Message posted	消息已发布
+Message thread	消息线程
+Mobile devices	移动设备
+Modal token ID	模态框令牌 ID
+Move to a dock	移动到机器坞
+Moving threads	正在移动线程
+My automations	我的自动化
+New automation	新建自动化
+New credential	新凭据
+New iPhone Duo	新 iPhone Duo
+No connections	无连接
+No domains yet	尚无域名
+No folders yet	尚无文件夹
+No invitations	无邀请
+No key changed	密钥未更改
+No review bots	无评审机器人
+No team mapped	未映射团队
+No threads yet	尚无线程
+Not synced yet	尚未同步
+of model usage	的模型用量
+On the SSO tab	在 SSO 选项卡上
+On this thread	在此线程上
+Open in editor	在编辑器中打开
+Open in GitHub	在 GitHub 中打开
+Open in thread	在线程中打开
+OpenAI API key	OpenAI API 密钥
+Opening folder	正在打开文件夹
+Out of credits	额度不足
+Output excerpt	输出摘录
+Page not found	页面未找到
+Paired devices	已配对设备
+Parent folders	父文件夹
+passport, visa	护照、签证
+Payment method	支付方式
+Pelican Orange	鹈鹕橙
+Plugin actions	插件操作
+Plugin results	插件结果
+policy command	策略命令
+PR state order	PR 状态顺序
+Press shortcut	按下快捷键
+Preview access	预览访问
+Previous match	上一个匹配
+Previous month	上个月
+Project access	项目访问权限
+Project number	项目编号
+Prompt variant	提示词变体
+puzzle, plugin	拼图、插件
+Ready to merge	可合并
+Recent threads	最近的线程
+Recently added	最近添加
+Recovery codes	恢复码
+Refresh events	刷新事件
+Remove trigger	移除触发器
+Removing phone	正在移除手机
+Renamed folder	已重命名文件夹
+Replaced phone	已更换手机
+Reporting back	正在回报
+Request failed	请求失败
+Request header	请求头
+Required value	必填值
+Resend API key	重新发送 API 密钥
+Resize sidebar	调整侧边栏大小
+Return to Capy	返回 Capy
+Review actions	评审操作
+Review credits	评审额度
+Review servers	评审服务器
+Revised visual	修订后的可视化
+Revoke API key	撤销 API 密钥
+Running memory	运行记忆
+Save cancelled	保存已取消
+Search devices	搜索设备
+Search Explore	搜索探索
+Search folders	搜索文件夹
+Search members	搜索成员
+Search servers	搜索服务器
+Search threads	搜索线程
+Select session	选择会话
+Sending review	正在发送评审
+Sent to admins	已发送给管理员
+Sentry project	Sentry 项目
+Server actions	服务器操作
+Set them today	立即设置
+Settings scope	设置范围
+Shadow reviews	影子评审
+Shape skeleton	形状骨架
+Shared storage	共享存储
+Side thread of	侧边线程属于
+Sidebar layout	侧边栏布局
+Signed commits	已签名提交
+Signing you in	正在为你登录
+Single sign-on	单点登录
+Skeleton group	骨架组
+Slack canvases	Slack 画布
+Slack channels	Slack 频道
+Snapshot ready	快照就绪
+Sort variables	排序变量
+Start at login	登录时启动
+Status changed	状态已更改
+Status unknown	状态未知
+Stop comparing	停止比较
+Stop requiring	停止要求
+Submit request	提交请求
+Target reached	已达成目标
+Team & billing	团队与账单
+Theme restored	主题已恢复
+Thread actions	线程操作
+Thread created	已创建线程
+Thread options	线程选项
+Toggle sidebar	切换侧边栏
+TransportError	传输错误
+Tree connector	树形连接线
+trust commands	信任命令
+Turn mobile on	开启移动端
+Two-step level	两步级别
+Under its name	以其名称
+Updating guide	正在更新指南
+Updating label	正在更新标签
+Updating state	正在更新状态
+Updating todos	正在更新待办
+Upload aborted	上传已中止
+Variable scope	变量范围
+Version digest	版本摘要
+Version review	版本评审
+Viewport width	视口宽度
+Waking machine	正在唤醒机器
+What Capy does	Capy 的功能
+What it covers	涵盖内容
+When to switch	何时切换
+Windows Medium	Windows 中型
+With the merge	随合并
+work to finish	待完成的工作
+Workspace type	工作区类型
+About 3 screens	约 3 个屏幕
+Account actions	账户操作
+Action required	需要操作
+Activity totals	活动总计
+Add description	添加描述
+Add instruction	添加指令
+Agent is active	智能体活跃中
+All automations	所有自动化
+Already claimed	已被认领
+Also listens on	还监听
+Animated number	动画数字
+Appearance sync	外观同步
+Asks time-lapse	请求延时
+Audio tracks of	音轨
+Automation name	自动化名称
+Back to archive	返回归档
+Back to capy.ai	返回 capy.ai
+Bot list source	机器人列表来源
+Captain options	队长选项
+Capy GitHub app	Capy GitHub 应用
+Capy's response	Capy 的回复
+Caught up after	追平于
+Change priority	更改优先级
+Check completed	检查已完成
+Checking deploy	正在检查部署
+checklist, list	清单、列表
+Choose a folder	选择文件夹
+Clear selection	清除选择
+Comment created	已创建评论
+Compound growth	复合增长
+Connection help	连接帮助
+Connection mode	连接模式
+Creating folder	正在创建文件夹
+Crew size in GB	团队规模（GB）
+Cron expression	Cron 表达式
+cursor-1, arrow	光标、箭头
+Daybreak access	Daybreak 访问
+Default project	默认项目
+Delete a thread	删除线程
+Deleting folder	正在删除文件夹
+deploy finished	部署完成
+Deploy workflow	部署工作流
+Desktop options	桌面选项
+Developer tools	开发者工具
+Disabled issues	已禁用议题
+Discard changes	放弃更改
+Display options	显示选项
+Ending the turn	正在结束本轮
+Envious Emerald	翡翠绿
+Everything else	其他所有
+Explore listing	探索列表
+Failed payments	失败的支付
+Filter projects	筛选项目
+Find repository	查找仓库
+Finishes wave 4	完成第 4 波
+Focus next pane	聚焦下一个窗格
+Folder contents	文件夹内容
+Footer triggers	页脚触发器
+Frequently used	常用
+Generated image	已生成图片
+gift-1, present	礼物、现在
+Grouping window	分组窗口
+Highlighted row	高亮行
+Idle compaction	空闲压缩
+Import progress	导入进度
+includes all of	包含全部
+includes any of	包含任一
+install command	安装命令
+Install command	安装命令
+InvalidUrlError	无效 URL 错误
+Invite by email	通过邮箱邀请
+Issue not found	议题未找到
+Issues detected	检测到议题
+joined the crew	加入了团队
+Jump to tab 1–9	跳转到标签页 1–9
+key-1, password	密钥、密码
+key-2, password	密钥、密码
+Kickback earned	已获得返利
+Kickback starts	返利开始
+Kickback unlock	返利解锁
+Leave a comment	留下评论
+Listed Captains	已列出队长
+Listed machines	已列出机器
+Listed projects	已列出项目
+Listing folders	正在列出文件夹
+Loading account	正在加载账户
+Loading billing	正在加载账单
+Loading devices	正在加载设备
+Loading diagram	正在加载图表
+Loading domains	正在加载域名
+Loading example	正在加载示例
+Loading Explore	正在加载探索
+Loading preview	正在加载预览
+Loading project	正在加载项目
+Loading sharing	正在加载共享
+Loading threads	正在加载线程
+Machine minutes	机器分钟
+Manage projects	管理项目
+Managed by Capy	由 Capy 管理
+Maximum 20 bots	最多 20 个机器人
+Memory settings	记忆设置
+Message actions	消息操作
+Modal workspace	模态框工作区
+Moved workspace	已移动工作区
+Moving to cloud	正在迁移到云端
+Needs attention	需要关注
+Never connected	从未连接
+New side thread	新侧边线程
+Next repository	下一个仓库
+Next thread tab	下一个线程标签页
+No active goals	无活跃目标
+No drives match	无匹配的云盘
+No ignore paths	无忽略路径
+No instructions	无指令
+No invoices yet	尚无发票
+No models found	未找到模型
+No projects yet	尚无项目
+No pull request	无拉取请求
+No repositories	无仓库
+OAuth client ID	OAuth 客户端 ID
+Offline changes	离线更改
+Onboarding tips	新手提示
+One short line.	一行简短的文字。
+Open Cloudflare	打开 Cloudflare
+Open in Desktop	在桌面版中打开
+Open in new tab	在新标签页中打开
+Opened on phone	已在手机上打开
+Opening preview	正在打开预览
+organization ID	组织 ID
+Organization ID	组织 ID
+Other worktrees	其他工作树
+Overlay opacity	浮层不透明度
+Painted intents	已绘制意图
+Partner credits	合作伙伴额度
+Passkey sign-in	通行密钥登录
+Plugin proposal	插件提案
+Private to Capy	仅 Capy 可见
+processor, chip	处理器、芯片
+Profile picture	头像
+Project actions	项目操作
+Prompt variants	提示词变体
+provider values	提供商值
+Quote from Capy	引用自 Capy
+Rank members by	成员排序依据
+RateLimit-Reset	限流重置
+Read appearance	读取外观
+Read phone logs	读取手机日志
+Recently closed	最近关闭
+Recently merged	最近合并
+Referral reward	推荐奖励
+Remove passkey?	移除通行密钥？
+Remove relation	移除关系
+Remove variable	移除变量
+Removed by Capy	已被 Capy 移除
+Renaming folder	正在重命名文件夹
+Replacing phone	正在更换手机
+Request changes	请求更改
+Request headers	请求头
+Restore version	恢复版本
+Review finished	评审完成
+Review settings	评审设置
+Save automation	保存自动化
+Screens passing	通过的屏幕
+Search actions…	搜索操作…
+Search API keys	搜索 API 密钥
+Search branches	搜索分支
+Search memories	搜索记忆
+Search projects	搜索项目
+Search settings	搜索设置
+Searched Sentry	已搜索 Sentry
+Segmented track	分段轨道
+Service account	服务账户
+Service command	服务命令

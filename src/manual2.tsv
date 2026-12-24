@@ -1,0 +1,600 @@
+next cycle	下一周期
+Next match	下一个匹配
+Next month	下个月
+No devices	无设备
+No folders	无文件夹
+No matches	无匹配项
+No project	无项目
+No sign-in	未登录
+Not billed	未计费
+Not in use	未使用
+Not linked	未关联
+Onboarding	新手引导
+Open diffs	打开差异
+Open issue	打开议题
+Open shell	打开终端
+Open table	打开表格
+Organizing	整理中
+OTP filled	已填写验证码
+Overridden	已覆盖
+Past goals	历史目标
+Per minute	每分钟
+Pin thread	置顶线程
+Pixel grid	像素网格
+Posting to	发布到
+PR filters	PR 筛选
+Preview as	预览为
+Processing	处理中
+Promotions	推广
+PRs merged	PR 已合并
+Publishing	发布中
+Purge name	清除名称
+Read theme	读取主题
+Replied on	回复于
+Repository	仓库
+Reset view	重置视图
+Reset zoom	重置缩放
+Retry time	重试时间
+Select all	全选
+Server key	服务器密钥
+Shell body	终端内容
+Short name	简称
+Show files	显示文件
+Side sheet	侧边面板
+State name	状态名称
+Still only	仍然仅
+Sub-issues	子议题
+Suggestion	建议
+Switch now	立即切换
+Team route	团队路由
+Test token	测试令牌
+Thumbnails	缩略图
+Time range	时间范围
+To-do list	待办列表
+Token file	令牌文件
+Token hint	令牌提示
+Token list	令牌列表
+Token type	令牌类型
+Trust Capy	信任 Capy
+Try it now	立即试用
+UI plugins	UI 插件
+Unarchived	已取消归档
+Usage view	用量视图
+Used phone	已用手机
+View plans	查看套餐
+Visible to	可见范围
+Waited for	已等待
+Wrap diffs	自动换行差异
+Your drive	你的云盘
+Your plans	你的套餐
+a thread in	一个线程在
+Access lost	访问权限丢失
+Actual size	实际大小
+Actual Size	实际大小
+Add balance	充值
+Add Captain	添加队长
+Add project	添加项目
+Add to chat	添加到聊天
+Added label	已添加标签
+Added state	已添加状态
+Agent hours	智能体时长
+All filters	所有筛选
+all threads	所有线程
+All threads	所有线程
+All Threads	所有线程
+Also raises	还会引发
+Annotations	标注
+API threads	API 线程
+API version	API 版本
+App control	应用控制
+Auto review	自动评审
+Auto-reload	自动重新加载
+Automations	自动化
+Bare glyphs	纯图标
+Base branch	基础分支
+Bottom fade	底部渐隐
+Bright page	浅色页面
+Cache write	缓存写入
+Capy Review	Capy 评审
+Change icon	更改图标
+CI failures	CI 失败
+Claude plan	Claude 套餐
+Cleaning up	清理中
+Clear cache	清除缓存
+Close panel	关闭面板
+Code review	代码评审
+Collapsible	可折叠
+Color theme	配色主题
+Coming soon	即将推出
+Connections	连接
+Connects to	连接到
+Copy branch	复制分支
+Copy bubble	复制气泡
+Copy button	复制按钮
+Created tag	已创建标签
+Credentials	凭据
+Crop aspect	裁剪比例
+Custom keys	自定义密钥
+Custom time	自定义时间
+Danger zone	危险区域
+DecodeError	解码错误
+Deleted tag	已删除标签
+Description	描述
+Desktop app	桌面应用
+Device name	设备名称
+Diff colors	差异配色
+Diff layout	差异布局
+Discussions	讨论
+Don't allow	不允许
+Drew visual	绘制了可视化
+Each member	每位成员
+EncodeError	编码错误
+Environment	环境
+Errors page	错误页面
+Exit code 1	退出码 1
+Expand file	展开文件
+Expand pane	展开窗格
+Experiments	实验
+Extra small	超小
+Field atlas	字段图集
+Filed issue	已提交议题
+Filter menu	筛选菜单
+Find member	查找成员
+Find people	查找成员
+Flag config	标记配置
+Folder name	文件夹名称
+Force merge	强制合并
+Forked from	分叉自
+Form fields	表单字段
+Free models	免费模型
+Git details	Git 详情
+Git status:	Git 状态：
+Go to Drive	前往云盘
+Godmode Red	Godmode Red
+Google said	Google 表示
+GPT-5.6 Sol	GPT-5.6 Sol
+Grass Green	草绿色
+Half circle	半圆
+Head branch	源分支
+Healthcheck	健康检查
+home, house	家、房子
+humans only	仅限人类
+Image input	图片输入
+In one week	一周后
+Interactive	交互式
+InvalidJson	无效 JSON
+InvalidUtf8	无效 UTF-8
+Invitations	邀请
+Is blocking	正在阻塞
+Issue title	议题标题
+Keep on top	保持置顶
+Label added	已添加标签
+Large title	大标题
+Link thread	关联线程
+Linux fixes	Linux 修复
+Listed tags	已列出标签
+Mac desktop	Mac 桌面端
+Marketplace	市场
+MCP servers	MCP 服务器
+Media scrim	媒体遮罩
+Merge order	合并顺序
+Models view	模型视图
+New Android	新 Android
+New Captain	新队长
+New members	新成员
+New project	新项目
+No API keys	无 API 密钥
+No assignee	无负责人
+No passkeys	无通行密钥
+No priority	无优先级
+No reaction	无表情回应
+No runs yet	尚无运行
+No tags yet	尚无标签
+Not allowed	不允许
+Not enabled	未启用
+Not run yet	尚未运行
+Not settled	未结算
+Not started	未开始
+Number keys	数字键
+Open plugin	打开插件
+Open thread	打开线程
+Open visual	打开可视化
+Org default	组织默认
+Other emoji	其他表情
+Other files	其他文件
+Other tools	其他工具
+OTP invalid	验证码无效
+Our own org	我们自己的组织
+Paste value	粘贴值
+Permissions	权限
+Pick a plan	选择套餐
+Placeholder	占位符
+Preferences	偏好设置
+Private key	私钥
+Read access	读取权限
+Recommended	推荐
+Remove dock	移除机器坞
+Remove pool	移除池
+Removed GPU	已移除 GPU
+Removed Mac	已移除 Mac
+Rename view	重命名视图
+Renamed tag	已重命名标签
+Replace All	全部替换
+Replying on	回复于
+Request log	请求日志
+Retry-After	重试等待
+Review bots	评审机器人
+Review tier	评审层级
+Right panel	右侧面板
+Rotate left	向左旋转
+Row actions	行操作
+Saved theme	已保存主题
+Scope owner	范围所有者
+Scroll fade	滚动渐隐
+Search tags	搜索标签
+Server name	服务器名称
+Shared file	共享文件
+Side thread	侧边线程
+signing key	签名密钥
+Slack emoji	Slack 表情
+Slack token	Slack 令牌
+Slack users	Slack 用户
+Source file	源文件
+Spreadsheet	电子表格
+Subscribers	订阅者
+Target line	目标行
+Theme pages	主题页面
+This device	此设备
+This period	本周期
+this thread	此线程
+This thread	此线程
+Thread code	线程代码
+Thread list	线程列表
+Toggle pane	切换窗格
+Two windows	两个窗口
+Unarchiving	取消归档中
+Unavailable	不可用
+Unconfirmed	未确认
+Unpublished	未发布
+Unsubscribe	取消订阅
+Update card	更新卡片
+Usage limit	用量限制
+Use default	使用默认
+Using phone	使用手机
+Vercel said	Vercel 表示
+Vercel team	Vercel 团队
+Verified by	验证者
+Visual fill	视觉填充
+Voice input	语音输入
+Waiting for	等待
+Watched for	已关注
+Web default	网页默认
+webhook URL	Webhook URL
+Webhook URL	Webhook URL
+What's left	剩余内容
+Work laptop	工作笔记本
+xAI API key	xAI API 密钥
+Your themes	你的主题
+Yuzu Yellow	柚子黄
+, 2 min left	，剩余 2 分钟
+Active goals	活跃目标
+Add relation	添加关系
+Add your own	添加你自己的
+Added by you	由你添加
+Adding label	正在添加标签
+Adding state	正在添加状态
+Agent access	智能体访问
+Agent config	智能体配置
+Align column	对齐列
+Answered ask	已回答请求
+API key help	API 密钥帮助
+API-key name	API 密钥名称
+Aside prefix	旁注前缀
+Asks you for	向你请求
+Attach files	附加文件
+Attach image	附加图片
+Attached GPU	已附加 GPU
+Attached Mac	已附加 Mac
+Audit events	审计事件
+Available in	可用于
+Available to	可用于
+Bot feedback	机器人反馈
+Bot messages	机器人消息
+Budget limit	预算限制
+Cancel batch	取消批次
+Cancel reply	取消回复
+Captain talk	队长对话
+Capy credits	Capy 额度
+Capy Desktop	Capy 桌面版
+Carried over	已结转
+Change email	更改邮箱
+Change model	切换模型
+Check circle	对勾圆圈
+Checkerboard	棋盘格
+Choice tiles	选项磁贴
+Choose model	选择模型
+Circle check	圆圈对勾
+Clear search	清除搜索
+Close filter	关闭筛选
+Close search	关闭搜索
+Code preview	代码预览
+Coding plans	编程套餐
+Collapse all	全部折叠
+Color format	颜色格式
+Command menu	命令菜单
+Commented on	评论于
+Commit email	提交邮箱
+Compare from	比较起点
+Computer use	电脑操作
+Connect wait	等待连接
+Context menu	上下文菜单
+Context used	已用上下文
+Contribution	贡献
+Copy details	复制详情
+Copy tab URL	复制标签页 URL
+Created goal	已创建目标
+Creating tag	正在创建标签
+crew threads	团队线程
+Custom limit	自定义限制
+Custom range	自定义范围
+Custom sound	自定义声音
+Custom views	自定义视图
+Database URL	数据库 URL
+Delete draft	删除草稿
+Delete label	删除标签
+Delete skill	删除技能
+Delete state	删除状态
+Delete table	删除表格
+Delete theme	删除主题
+Deleting tag	正在删除标签
+Desktop step	桌面步骤
+Device frame	设备边框
+Display name	显示名称
+Dither cover	抖动封面
+Done editing	完成编辑
+Draft opened	已打开草稿
+Duplicate to	创建副本到
+Edit comment	编辑评论
+Edit message	编辑消息
+Edited image	已编辑图片
+Edited theme	已编辑主题
+Empty circle	空心圆
+Empty script	空脚本
+Every source	所有来源
+Exposed apps	已暴露应用
+Field family	字段族
+File actions	文件操作
+Filing issue	正在提交议题
+Filter chips	筛选标签
+Filter files	筛选文件
+Filter tools	筛选工具
+Find channel	查找频道
+Find in chat	在聊天中查找
+Find in diff	在差异中查找
+Find project	查找项目
+Fire a toast	触发提示
+First review	首次评审
+For everyone	面向所有人
+Fork created	已创建分叉
+Fork summary	分叉摘要
+Free on Capy	Capy 免费
+Generic OIDC	通用 OIDC
+GitHub guide	GitHub 指南
+GitHub login	GitHub 登录
+GitHub stars	GitHub 星标
+GitHub token	GitHub 令牌
+Go to issues	前往议题
+Go to Memory	前往记忆
+Google Cloud	Google Cloud
+GPU machines	GPU 机器
+Grant access	授予访问权限
+Groq API key	Groq API 密钥
+Group events	分组事件
+Hidden files	隐藏文件
+Hide changes	隐藏更改
+Hide outline	隐藏大纲
+Hold to talk	按住说话
+Hooks digest	钩子摘要
+Icon buttons	图标按钮
+Ignore paths	忽略路径
+Init command	初始化命令
+Installed on	安装于
+Instructions	指令
+Integrations	集成
+is either of	是以下之一
+issue author	议题作者
+Issue labels	议题标签
+Issue prefix	议题前缀
+Issue states	议题状态
+Keep on disk	保留在磁盘
+Key rejected	密钥被拒绝
+LineTooLarge	行过长
+Link expired	链接已过期
+List buckets	列出存储桶
+Listed ports	已列出端口
+Listing tags	正在列出标签
+Loading diff	正在加载差异
+Loading file	正在加载文件
+Loading list	正在加载列表
+Loading more	正在加载更多
+Loading rows	正在加载行
+Mac machines	Mac 机器
+Machine size	机器规格
+Make private	设为私有
+Mark as read	标记为已读
+Media shapes	媒体形状
+Merge commit	合并提交
+Message body	消息正文
+Metadata URL	元数据 URL
+Metrics only	仅指标
+Minus circle	减号圆圈
+Mobile build	移动端构建
+Modal tokens	模态框令牌
+Model access	模型访问
+More actions	更多操作
+Needs answer	需要回答
+New issue in	新建议题于
+New sign-ins	新登录
+New terminal	新终端
+Next Tuesday	下周二
+Next version	下一版本
+No docks yet	尚无机器坞
+No Setup yet	尚无配置
+Not accepted	未接受
+Not approved	未批准
+Not paid yet	尚未支付
+Not read yet	尚未读取
+Not used yet	尚未使用
+OAuth client	OAuth 客户端
+Off-schedule	非计划
+On the panel	在面板上
+Open browser	打开浏览器
+Open preview	打开预览
+Open project	打开项目
+Organization	组织
+OTP disabled	验证码已禁用
+Out of usage	用量已耗尽
+Pages at top	页面置顶
+Pairing code	配对码
+Pairing help	配对帮助
+Participants	参与者
+Paste a link	粘贴链接
+PDF document	PDF 文档
+Phone asleep	手机休眠
+Plugin guide	插件指南
+Plugin hooks	插件钩子
+Preview card	预览卡片
+Previous ask	上一个请求
+Previous tab	上一个标签页
+Private work	私有工作
+Product news	产品动态
+Project name	项目名称
+pull request	拉取请求
+Pull request	拉取请求
+Ran a script	运行了脚本
+Rate limited	已限流
+Reacted with	回应了
+Read metrics	读取指标
+Read objects	读取对象
+Read secrets	读取密钥
+Remote build	远程构建
+Remove image	移除图片
+Remove route	移除路由
+Removing GPU	正在移除 GPU
+Removing Mac	正在移除 Mac
+Renaming tag	正在重命名标签
+Repositories	仓库
+Resize panel	调整面板大小
+Reveal value	显示值
+Review tiers	评审层级
+Rotate right	向右旋转
+Rule actions	规则操作
+Runs started	已开始运行
+Save changes	保存更改
+Saved memory	已保存记忆
+Saved plugin	已保存插件
+Saving theme	正在保存主题
+Search emoji	搜索表情
+Search files	搜索文件
+Search icons	搜索图标
+Search turns	搜索轮次
+Seat pricing	席位定价
+Service user	服务用户
+Set your own	自行设置
+Setup phases	配置阶段
+Shield check	盾牌对勾
+Shimmer text	微光文字
+Show changes	显示更改
+Show outline	显示大纲
+Side threads	侧边线程
+Signed in as	登录身份
+siren, alarm	警笛、警报
+Slack access	Slack 访问
+Software key	软件密钥
+Sort threads	排序线程
+Sound volume	音量
+Staff models	内部模型
+Staging only	仅预发布
+Status check	状态检查
+Status glyph	状态图标
+Status label	状态标签
+Status sizes	状态尺寸
+Subscription	订阅
+Team devices	团队设备
+Tell us more	告诉我们更多
+Test sign-in	测试登录
+Theme colors	主题颜色
+Theme edited	已编辑主题
+Theme review	主题评审
+This browser	此浏览器
+this Captain	此队长
+This Captain	此队长
+This machine	此机器
+Thread marks	线程标记
+Thread title	线程标题
+Toggle theme	切换主题
+trust policy	信任策略
+Trust policy	信任策略
+Unpin thread	取消置顶线程
+Unpublishing	取消发布中
+Unsent draft	未发送草稿
+Updated goal	已更新目标
+Usage alerts	用量提醒
+User details	用户详情
+Video player	视频播放器
+View billing	查看账单
+Vite preview	Vite 预览
+Wake machine	唤醒机器
+Watching for	正在关注
+Weekly recap	每周回顾
+Welcome back	欢迎回来
+Who can open	谁可以打开
+Without Capy	不使用 Capy
+Your account	你的账户
+Your devices	你的设备
+, 40 sec left	，剩余 40 秒
+a crew thread	一个团队线程
+Adaptive menu	自适应菜单
+Add reviewers	添加评审人
+Add variables	添加变量
+Admin actions	管理员操作
+Agents & bots	智能体与机器人
+All 6 screens	全部 6 个屏幕
+all subagents	所有子智能体
+Allow request	允许请求
+Android phone	Android 手机
+Another round	再来一轮
+at, handle, @	at、handle、@
+Attaching GPU	正在附加 GPU
+Attaching Mac	正在附加 Mac
+Authorized by	授权者
+Back to files	返回文件
+Back to Setup	返回配置
+Billing suite	账单套件
+Blushing Pink	腮红粉
+bots included	包含机器人
+Branch prefix	分支前缀
+Branch pushed	分支已推送
+Build history	构建历史
+Build machine	构建机器
+Bulleted list	项目符号列表
+C, chip strip	C、标签条
+Captain goals	队长目标
+Change avatar	更换头像
+Change labels	更改标签
+Change status	更改状态
+Change undone	更改已撤销
+Charged spent	已计费支出
+Checked CI on	已检查 CI 于
+Choose a plan	选择套餐
+CI automation	CI 自动化
+Clear cookies	清除 Cookie
+Client secret	客户端密钥
+Close preview	关闭预览
+Cloud threads	云端线程
+Code language	代码语言
+Collapse file	折叠文件
+Commenting on	评论于
+Commit author	提交作者
+Compare range	比较范围
+Configuration	配置

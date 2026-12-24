@@ -1,0 +1,405 @@
+${} ms	{0} 毫秒
+${} px	{0} px
+${} GB	{0} GB
+${} days	{0} 天
+${} done	{0} 已完成
+${} hours	{0} 小时
+${} added	已添加 {0}
+Keep ${}?	保留 {0}？
+${} failed	{0} 失败
+${} models	{0} 个模型
+${} images	{0} 张图片
+Resets ${}	重置 {0}
+Model: ${}	模型：{0}
+${} passed	{0} 已通过
+${} removed	已移除 {0}
+Version ${}	版本 {0}
+${} minutes	{0} 分钟
+${} actions	{0} 个操作
+Unlink ${}?	取消关联 {0}？
+Captain ${}	队长 {0}
+Remove ${}?	移除 {0}？
+${} invited	已邀请 {0}
+${} threads	{0} 个线程
+${} pending	{0} 待处理
+Subagent ${}	子智能体 {0}
+file id: ${}	文件 ID：{0}
+Project: ${}	项目：{0}
+${} selected	已选择 {0}
+${} archived	已归档 {0}
+Open ${}#${}	打开 {0}#{1}
+${} left ${}	{0} 剩余 {1}
+Show ${} more	显示另外 {0} 个
+viewport: ${}	视口：{0}
+Viewport: ${}	视口：{0}
+${}% uploaded	已上传 {0}%
+Capy Max $${}	Capy Max ${0}
+Priority: ${}	优先级：{0}
+Resets at ${}	重置于 {0}
+${} of ${} GB	{0} / {1} GB
+Use ${} color	使用 {0} 颜色
+Move ${} down	将 {0} 下移
+Comment by ${}	{0} 的评论
+React with ${}	用 {0} 回应
+Connecting ${}	正在连接 {0}
+${}, show work	{0}，显示工作
+After ${} days	{0} 天后
+Probe host ${}	探测主机 {0}
+Microphone ${}	麦克风 {0}
+Turned off ${}	已关闭 {0}
+${} in credits	{0} 额度
+Pick ${} color	选择 {0} 颜色
+Delete tag ${}	删除标签 {0}
+Screenshot ${}	截图 {0}
+Applied to ${}	已应用于 {0}
+Share with ${}	与 {0} 共享
+Open goal, ${}	打开目标，{0}
+${} (detached)	{0}（已分离）
+the ${} plugin	{0} 插件
+Switched to ${}	已切换到 {0}
+media type: ${}	媒体类型：{0}
+Details for ${}	{0} 的详情
+Actions for ${}	{0} 的操作
+Every ${} hours	每 {0} 小时
+Open thread ${}	打开线程 {0}
+Everyone at ${}	{0} 的每个人
+Waiting for ${}	正在等待 {0}
+Downloading ${}	正在下载 {0}
+Options for ${}	{0} 的选项
+Background: ${}	背景：{0}
+Sessions in ${}	{0} 中的会话
+Likely fix: ${}	可能的修复：{0}
+${} invited you	{0} 邀请了你
+Last synced ${}	上次同步 {0}
+Spent ${} reads	已用 {0} 次读取
+Header ${} name	请求头 {0} 名称
+Add Capy to ${}	将 Capy 添加到 {0}
+Continue on ${}	继续使用 {0}
+Not on this ${}	不在此 {0} 上
+${} base branch	{0} 基础分支
+${} discussions	{0} 个讨论
+Loading ${}#${}	正在加载 {0}#{1}
+Mac ${} desktop	Mac {0} 桌面
+Also switch ${}	同时切换 {0}
+${} to the crew	{0} 到团队
+${} and its crew	{0} 及其团队
+${} instructions	{0} 指令
+Edit comment ${}	编辑评论 {0}
+Other crew (${})	其他团队（{0}）
+${} of 6 passing	{0} / 6 通过
+FRO-${} is on it	FRO-{0} 正在处理
+${} was rejected	{0} 被拒绝
+${}, show issues	{0}，显示议题
+Header ${} value	请求头 {0} 值
+${} runs started	已开始 {0} 次运行
+${} out of usage	{0} 额度已用完
+Hand over to ${}	移交给 {0}
+No ${} variables	无 {0} 变量
+Sent only to ${}	仅发送给 {0}
+${} (background)	{0}（后台）
+Checking ${} link	正在检查 {0} 链接
+Subagent ${}: ${}	子智能体 {0}：{1}
+a timer until ${}	计时器至 {0}
+Machine size: ${}	机器规格：{0}
+Search or add ${}	搜索或添加 {0}
+Every ${} minutes	每 {0} 分钟
+Edit tags for ${}	编辑 {0} 的标签
+${} is signed out	{0} 已退出登录
+${}, new activity	{0}，新活动
+${} of ${} failed	{0} / {1} 失败
+${} · Unavailable	{0} · 不可用
+Turn ${} on first	先开启 {0}
+Switch now to ${}	立即切换到 {0}
+${} is turned off	{0} 已关闭
+New thread in ${}	{0} 中的新线程
+Other on this ${}	此 {0} 上的其他
+${} from the crew	来自团队的 {0}
+Remove comment ${}	移除评论 {0}
+Linking ${} on ${}	正在关联 {0} 于 {1}
+Switch to ${} mode	切换到 {0} 模式
+${}, this computer	{0}，此电脑
+${} hidden folders	{0} 个隐藏文件夹
+Mints keys for ${}	为 {0} 签发密钥
+Open ${} in Linear	在 Linear 中打开 {0}
+Range refused: ${}	范围被拒绝：{0}
+Switch to ${} now?	立即切换到 {0}？
+Verify failed: ${}	验证失败：{0}
+Open ${} on GitHub	在 GitHub 上打开 {0}
+Handed over to ${}	已移交给 {0}
+${} renamed to ${}	{0} 重命名为 {1}
+Missing change ${}	缺少更改 {0}
+Failed at ${}: ${}	失败于 {0}：{1}
+${} matching “${}”	匹配“{1}”的 {0}
+the ${} MCP server	{0} MCP 服务器
+Returned to ${}${}	已返回 {0}{1}
+Uploading ${} files	正在上传 {0} 个文件
+Use ${} color theme	使用 {0} 配色主题
+This ${} is offline	此 {0} 已离线
+Remove argument ${}	移除参数 {0}
+Select ${} sessions	选择 {0} 个会话
+Serve ${} models${}	提供 {0} 个模型{1}
+Connect ${} to Capy	将 {0} 连接到 Capy
+Folder moved on ${}	文件夹在 {0} 上移动
+Remove ${} from ${}	从 {1} 移除 {0}
+${} review fork PRs	{0} 评审分叉 PR
+${}% of org, ${} GB	组织的 {0}%，{1} GB
+${} Windows desktop	{0} Windows 桌面
+${} more in Threads	线程中还有 {0} 个
+${} Slack for “${}”	{1} 的 {0} Slack
+Couldn’t attach ${}	无法附加 {0}
+the ${} retry at ${}	{0} 重试于 {1}
+Merge capy#${} (${})	合并 capy#{0}（{1}）
+Often added with ${}	常与 {0} 一起添加
+Capy Max $${} annual	Capy Max 年付 ${0}
+${} made ${} updates	{0} 进行了 {1} 次更新
+Saving priority: ${}	正在保存优先级：{0}
+${} ${} for everyone	{0} {1} 对所有人
+Runs out ${}, ${}${}	用完 {0}，{1}{2}
+${} usage, ${}% left	{0} 用量，剩余 {1}%
+${} asked for access	{0} 请求了访问权限
+Dock consent for ${}	{0} 的机器坞同意
+Not trusted yet, ${}	尚未信任，{0}
+${} reached or ended	{0} 已达成或结束
+${}, open automation	{0}，打开自动化
+for ${} and ${} more	用于 {0} 以及另外 {1} 个
+${} pull requests${}	{0} 个拉取请求{1}
+${} ${} from Explore	{0} {1} 来自探索
+Open Settings for ${}	打开 {0} 的设置
+${} connection failed	{0} 连接失败
+${}: show all running	{0}：显示所有运行中
+Admission failed: ${}	准入失败：{0}
+Slack messages in ${}	{0} 中的 Slack 消息
+${} is not responding	{0} 无响应
+This ${} was unpaired	此 {0} 已取消配对
+Could not install ${}	无法安装 {0}
+Invalid character ${}	无效字符 {0}
+${} Tailscale for ${}	{0} Tailscale 用于 {1}
+Context window of ${}	{0} 的上下文窗口
+Requests go to ${}${}	请求发往 {0}{1}
+${} is already listed	{0} 已在列表中
+Threads from ${}, ${}	来自 {0}、{1} 的线程
+Sent to admins of ${}	已发送给 {0} 的管理员
+${} automatic reviews	{0} 次自动评审
+Save card and pay ${}	保存银行卡并支付 {0}
+${} invited you · ${}	{0} 邀请了你 · {1}
+Edit shortcut for ${}	编辑 {0} 的快捷键
+Issues matching “${}”	匹配“{0}”的议题
+${} is busy right now	{0} 目前正忙
+Access to ${} revoked	已撤销对 {0} 的访问权限
+Reset ${} to automatic	将 {0} 重置为自动
+On for all ${} members	对全部 {0} 名成员开启
+Billed by Revyl to ${}	由 Revyl 计费到 {0}
+Plan credits renew ${}	套餐额度续订于 {0}
+Now on Capy credits${}	现使用 Capy 额度{0}
+Any folder on this ${}	此 {0} 上的任意文件夹
+${} timeout in seconds	{0} 超时（秒）
+Ask ${} for a new goal	向 {0} 请求新目标
+${} of ${} docks ready	{0} / {1} 个机器坞就绪
+${} more, type to find	还有 {0} 个，输入以查找
+Subagent ${} is paused	子智能体 {0} 已暂停
+All your threads on ${}	你在 {0} 上的所有线程
+Only ${} for 15 minutes	仅 {0}，持续 15 分钟
+Open ${} at comment ${}	打开 {0} 的评论 {1}
+${}, your current theme	{0}，你当前的主题
+${} refused the request	{0} 拒绝了请求
+No projects use ${} yet	尚无项目使用 {0}
+Change ${} filter value	更改 {0} 筛选值
+Walkthrough · ${} · ${}	演练 · {0} · {1}
+Voice input failed: ${}	语音输入失败：{0}
+(${}, only on this key)	（{0}，仅此密钥）
+Threads from ${}, Slack	来自 {0}、Slack 的线程
+Your invite unlocks ${}	你的邀请解锁 {0}
+${} is still connecting	{0} 仍在连接
+Enable instruction: ${}	启用指令：{0}
+${} review status check	{0} 评审状态检查
+Record shortcut for ${}	录制 {0} 的快捷键
+Current background, ${}	当前背景，{0}
+awaiting ${}'s approval	等待 {0} 的批准
+${} demoted to a thread	{0} 已降级为线程
+Your instructions in ${}	你在 {0} 中的指令
+Open ${} settings on ${}	在 {1} 上打开 {0} 设置
+${} is asleep or offline	{0} 已休眠或离线
+This ${} needs an update	此 {0} 需要更新
+${}, suspended on GitHub	{0}，已在 GitHub 上暂停
+Back to reference ${}${}	返回参考 {0}{1}
+Before / after, ${}: ${}	之前 / 之后，{0}：{1}
+Instruction actions: ${}	指令操作：{0}
+Should have reset at ${}	应重置于 {0}
+${} reading Slack as ${}	{0} 正以 {1} 身份读取 Slack
+Open current memory: ${}	打开当前记忆：{0}
+Checks passed on capy#${}	capy#{0} 检查通过
+${} commented on capy#${}	{0} 评论了 capy#{1}
+On for ${} of ${} members	对 {1} 名成员中的 {0} 名开启
+Switched to ${} · ${} ${}	已切换到 {0} · {1} {2}
+Tailscale options for ${}	{0} 的 Tailscale 选项
+Verify ${} with DNS first	先用 DNS 验证 {0}
+Replaces the existing ${}	替换现有的 {0}
+Value replaced by the ${}	值被 {0} 替换
+Remove people outside ${}	移除 {0} 之外的人员
+Loading ${} pull requests	正在加载 {0} 个拉取请求
+Show more (${} remaining)	显示更多（剩余 {0} 个）
+We'll email a code to ${}	我们会将验证码发送到 {0}
+${} more in Pull requests	拉取请求中还有 {0} 个
+Decoder worker failed: ${}	解码 worker 失败：{0}
+Switch window, showing ${}	切换窗口，显示 {0}
+Subscription ${}, BYOK ${}	订阅 {0}，BYOK {1}
+Wrote 74,618 bytes to ${}.	已写入 74,618 字节到 {0}。
+Could not parse patch: ${}	无法解析补丁：{0}
+Session access on this ${}	此 {0} 上的会话访问
+Enter the code sent to ${}	输入发送到 {0} 的验证码
+Edit context window of ${}	编辑 {0} 的上下文窗口
+merged branch ${} into ${}	已将分支 {0} 合并到 {1}
+cherry-picked ${} into ${}	已将 {0} 拣选到 {1}
+Other, outside the top ${}	其他，前 {0} 之外
+${} review credits a month	每月 {0} 评审额度
+${} machines come with ${}	{0} 台机器附带 {1}
+Promoted to Captain as ${}	已晋升为 {0} 队长
+Wrote 180,368 bytes to ${}.	已写入 180,368 字节到 {0}。
+${} of ${} automation${} on	{0} / {1} 个自动化{2}已开启
+Saving priority ${} for ${}	正在为 {1} 保存优先级 {0}
+Finish setting up ${} first	先完成 {0} 的设置
+${} machine minutes a month	每月 {0} 机器分钟
+$${} of model usage a month	每月 ${0} 模型用量
+Capy Max was not added, ${}	Capy Max 未添加，{0}
+Include ${} in the snapshot	将 {0} 包含在快照中
+Denied reading Slack as ${}	已拒绝以 {0} 身份读取 Slack
+Only ${} in ${} and its crew	仅 {0} 在 {1} 及其团队中
+Removes ${} from your themes	从你的主题中移除 {0}
+Only ${} can run automations	只有 {0} 可以运行自动化
+Nothing answered on port ${}	端口 {0} 无响应
+${} is held on a usage limit	{0} 因用量限制被暂缓
+This ${}'s pairing is broken	此 {0} 的配对已损坏
+Matches ${} in your projects	匹配你项目中的 {0}
+This billing link is for ${}	此账单链接属于 {0}
+The billing below is for ${}	以下账单属于 {0}
+Exclude path pattern for ${}	{0} 的排除路径模式
+Device offline, moved to ${}	设备离线，已移动到 {0}
+Archived after ${} days idle	空闲 {0} 天后归档
+Reading Slack as ${} revoked	已撤销以 {0} 身份读取 Slack
+Compacted from ${} tokens${}	已从 {0} Token 压缩{1}
+Rename ${} before adding ${}	添加 {1} 前重命名 {0}
+the ${} limit to reset at ${}	{0} 限制重置于 {1}
+Actions for invitation to ${}	{0} 邀请的操作
+${} in credits to get started	{0} 额度即可开始
+Machine reconnected after ${}	机器在 {0} 后重新连接
+Ask an owner of ${} to link it	请 {0} 的所有者关联它
+Message delivered with ${} ${}	消息已投递，附带 {0} {1}
+This ${} isn't paired with ${}	此 {0} 未与 {1} 配对
+${} standard, ${} in Fast mode	{0} 标准，{1} 快速模式
+Sign in through ${} once first	先通过 {0} 登录一次
+Agent hours by start hour, ${}	按开始小时统计的智能体时长，{0}
+${}, not a valid email address	{0}，不是有效的邮箱地址
+Triggered ${} alert on checkout	在结账时触发了 {0} 警报
+Capy can reach ${} repositories	Capy 可访问 {0} 个仓库
+${} will be added automatically	{0} 将自动添加
+Used up, plan credits renew ${}	已用完，套餐额度续订于 {0}
+Actions for inactive member ${}	非活跃成员 {0} 的操作
+Loading files inside skills/${}	正在加载 skills/{0} 内的文件
+Continue on ${} from checkpoint	从检查点继续使用 {0}
+Capy moved the workspace to ${}	Capy 已将工作区移动到 {0}
+Thread resolved on GitHub by ${}	线程已由 {0} 在 GitHub 上解决
+Audio playback setup failed: ${}	音频播放设置失败：{0}
+Message delivered with ${} files	消息已投递，附带 {0} 个文件
+The stream endpoint answered ${}	流端点响应了 {0}
+${}. Try again or switch models.	{0}。请重试或切换模型。
+Moving to ${} once ${} is set up	{1} 设置完成后移动到 {0}
+Update Capy on this ${} to stream	在此 {0} 上更新 Capy 以串流
+Update Capy to reconnect this ${}	更新 Capy 以重新连接此 {0}
+Keep working when this ${} sleeps	此 {0} 休眠时继续工作
+Try again to change or remove ${}	重试更改或移除 {0}
+${} keys, spend not split per key	{0} 个密钥，支出不按密钥拆分
+Your ${} credits are ready to use	你的 {0} 额度已可使用
+Capy answered with an error (${})	Capy 返回了错误（{0}）
+${} took over the thread from ${}	{0} 从 {1} 接管了线程
+Members on ${} sign in through ${}	{0} 上的成员通过 {1} 登录
+Approve clean pull requests in ${}	在 {0} 中批准干净的拉取请求
+Up to ${} in credits from a friend	好友赠送最高 {0} 额度
+Setup did not complete on ${}: ${}	{0} 上的配置未完成：{1}
+Could not read sessions on this ${}	无法读取此 {0} 上的会话
+Remove ${} and set it up again first	先移除 {0} 并重新设置
+No longer shared, so it stays on ${}	不再共享，因此保留在 {0} 上
+${} storage is full (${} characters)	{0} 存储已满（{1} 个字符）
+Everyone who can see ${} and its crew	所有能看到 {0} 及其团队的人
+${}, renews itself while you use Capy	{0}，使用 Capy 时自动续期
+${} requires SSO sign-in for this ${}	{0} 要求此 {1} 使用 SSO 登录
+${}, could not read this installation	{0}，无法读取此安装
+${} is set by Capy, pick another name	{0} 由 Capy 设置，请选择其他名称
+${} no longer signs anyone in to Capy	{0} 不再让任何人登录 Capy
+It can run there again in ${} seconds	它可在 {0} 秒后再次在那里运行
+Change ${} filter value, currently ${}	更改 {0} 筛选值，当前为 {1}
+Port ${} is not exposed on this thread	端口 {0} 未在此线程上暴露
+Exposed Vite preview on port 5173: ${}	已在端口 5173 暴露 Vite 预览：{0}
+Change priority for ${}, currently ${}	更改 {0} 的优先级，当前为 {1}
+Every organization needs one ${} state	每个组织需要一个 {0} 状态
+${} is deleted, it has no crew threads	{0} 已删除，它没有团队线程
+${} signs in through your organization	{0} 通过你的组织登录
+Port ${} did not open within 90 seconds	端口 {0} 在 90 秒内未打开
+${} is on it. I'll bring you the merge.	{0} 正在处理。我会把合并结果带给你。
+${} refused the request. Running on ${}	{0} 拒绝了请求。正在使用 {1} 运行
+Waiting for ${}'s owner to allow access	正在等待 {0} 的所有者允许访问
+LiveKit connection state changed to ${}	LiveKit 连接状态变为 {0}
+${} shared in ${}, add the ones you want	{0} 在 {1} 中共享，添加你想要的
+audio window: ${}–${} s across the width	音频窗口：{0}–{1} 秒，横跨宽度
+Your ${} credits are ready to use and ${}	你的 {0} 额度已可使用，并且 {1}
+Available through your email domain · ${}	通过你的邮箱域名可用 · {0}
+Codex returned error: Overloaded - try ${}	Codex 返回错误：过载 - 请尝试 {0}
+${} declined the live view for this thread	{0} 拒绝了此线程的实时视图
+Claude Code and Codex sessions on this ${}	此 {0} 上的 Claude Code 和 Codex 会话
+${} could not load its shared storage: ${}	{0} 无法加载其共享存储：{1}
+${}'s owner declined access to this thread	{0} 的所有者拒绝了此线程的访问
+The saved pairing can't be read on this ${}	无法在此 {0} 上读取已保存的配对
+Change Due date filter value, currently ${}	更改截止日期筛选值，当前为 {0}
+${} hasn't granted you access to its shells	{0} 尚未授予你访问其 shell 的权限
+Paused until ${} is verified with DNS again	暂停直到 {0} 再次通过 DNS 验证
+Save as your ${} default for threads you own	保存为你拥有的线程的 {0} 默认值
+No Claude Code or Codex sessions on this ${}	此 {0} 上没有 Claude Code 或 Codex 会话
+Security check did not pass, try again (${})	安全检查未通过，请重试（{0}）
+Unknown tag ${}, insert one from the tag list	未知标签 {0}，请从标签列表插入
+The command did not finish within ${} seconds	命令未在 {0} 秒内完成
+Members on ${} sign in the way they did before	{0} 上的成员按之前的方式登录
+Listed under Shared by teammates, ${} added it	列在“队友共享”下，{0} 添加了它
+${} asks every member to sign in with a passkey	{0} 要求每位成员使用通行密钥登录
+Change Pull request filter value, currently ${}	更改拉取请求筛选值，当前为 {0}
+The key ${} is already taken here, so rename it	键 {0} 已在此使用，请重命名
+Revision ${} did not load, press to reload: ${}	修订 {0} 未加载，按此重新加载：{1}
+Removes skills/${} and every file in it from ${}	从 {1} 移除 skills/{0} 及其中的所有文件
+This ${} is paired into ${} under another account	此 {0} 以另一个账户配对到 {1}
+${} requires two-step verification for this device	{0} 要求此设备使用两步验证
+Capy uses the new ${} values from the next sign-in	Capy 从下次登录起使用新的 {0} 值
+${} machines are not enabled for this organization	此组织未启用 {0} 机器
+${} storage is still loading, try again in a moment	{0} 存储仍在加载，请稍后再试
+Setup failed${}, run it again from the machine menu	配置失败{0}，请从机器菜单重新运行
+Add another way to sign in before you disconnect ${}	断开 {0} 前先添加另一种登录方式
+Archived automatically after ${} days with no activity	无活动 {0} 天后自动归档
+Where ${} and its crew work, and the accounts they use	{0} 及其团队的工作位置及使用的账户
+Turned off after ${} failures in ${} minutes. Last: ${}	在 {1} 分钟内失败 {0} 次后关闭。最后：{2}
+Start a thread on this ${} and pick the project's folder	在此 {0} 上启动线程并选择项目文件夹
+${} was removed from Capy, so this thread can't run on it	{0} 已从 Capy 移除，因此此线程无法在其上运行
+Anthropic declined this request, rerouted from ${} to ${}	Anthropic 拒绝了此请求，已从 {0} 改道到 {1}
+Waiting on 1 operation (${}), resuming when any completes.	正在等待 1 个操作（{0}），任一完成即恢复。
+The switch to ${} is removed and your plan renews as usual	切换到 {0} 已移除，你的套餐照常续订
+Round ${}: what landed, what is blocked, and what needs me?	第 {0} 轮：完成了什么、阻塞了什么、需要我做什么？
+No bot with this login has authored on your pull requests${}	没有使用此登录名的机器人在你的拉取请求上署名{0}
+Everyone with an address on this domain signs in through ${}	此域名下的所有人通过 {0} 登录
+Could not load plugin storage, retrying every 30 seconds: ${}	无法加载插件存储，每 30 秒重试：{0}
+This window stopped working. The renderer exited: ${}, code ${}.	此窗口停止工作。渲染器退出：{0}，代码 {1}。
+The ring fix is green. Merge ${}? It's one line and I'd take it.	圆环修复已通过。合并 {0}？只有一行，我会接受。
+Sign in again with single sign-on so Capy can check that ${} works	请使用单点登录重新登录，以便 Capy 检查 {0} 是否可用
+Seconds before resuming regardless, at most ${}. Not with wake_at.	无论如何恢复前的秒数，最多 {0}。不与 wake_at 同用。
+Agent hours by weekday and hour, ${}, arrow keys move between cells	按星期和小时统计的智能体时长，{0}，方向键在单元格间移动
+Read-only as @${} in channels, DMs, and group DMs, never posts as you	在频道、私信和群组私信中只读为 @{0}，绝不以你的身份发帖
+capy.mcp.call takes the tool's arguments as one object. Example: ${}.	capy.mcp.call 将工具参数作为一个对象。示例：{0}。
+capy.mcp.call arguments are ${} characters of JSON; the limit is ${}.	capy.mcp.call 参数为 {0} 个 JSON 字符；上限为 {1}。
+Crew thread ${} is held on a credits question only a person can answer	团队线程 {0} 因只有人能回答的额度问题被暂缓
+Idle workspace cleared after ${}, the next run starts fresh from Setup	空闲工作区在 {0} 后清除，下次运行从配置重新开始
+Unsupported response content-type for status ${}: ${}. Expected one of: ${}	状态 {0} 的响应内容类型不受支持：{1}。应为以下之一：{2}
+Paused because the single sign-on add-on ended, add it again to turn ${} back on	因单点登录附加组件结束而暂停，再次添加以重新开启 {0}
+Stopped: the plugin did not respond for ${} ms. Look for a loop that never ends.	已停止：插件 {0} 毫秒无响应。请查找永不结束的循环。
+capy.mcp.call needs a tool name such as "get_pull_request"; got ${}. Example: ${}.	capy.mcp.call 需要工具名称如 "get_pull_request"；实际为 {0}。示例：{1}。
+The tooltip fix is green and reviewed. Merge ${}? It only moves the tooltip and I'd take it.	工具提示修复已通过并评审。合并 {0}？它只移动工具提示，我会接受。
+The plugin did not render within ${} ms. Return <Loading /> first and load data with useQuery.	插件未在 {0} 毫秒内渲染。先返回 <Loading /> 并用 useQuery 加载数据。
+People you add can message ${}, answer its asks, run its crew, merge through it and read its drive	你添加的人可以给 {0} 发消息、回答其请求、运行其团队、通过它合并并读取其云盘
+The browser did not start audio output within ${} s; check that an audio output device is available	浏览器未在 {0} 秒内启动音频输出；请检查是否有可用的音频输出设备
+Longest time to wait, in milliseconds. Defaults to ${}. On timeout the current text is returned with timedOut set.	最长等待时间（毫秒）。默认 {0}。超时时返回当前文本并设置 timedOut。
+The ring flicker was its transition restarting on every keystroke. The fix is up as ${} and its checks are running.	圆环闪烁是因为每次按键都重启过渡。修复已提交为 {0}，检查正在运行。
+capy.mcp.call needs a server key such as "github", "linear", or the key of one of your MCP connections; got ${}. Example: ${}.	capy.mcp.call 需要服务器键如 "github"、"linear" 或你的某个 MCP 连接的键；实际为 {0}。示例：{1}。

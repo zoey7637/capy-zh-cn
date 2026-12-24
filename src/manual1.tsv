@@ -1,0 +1,993 @@
+Me	我
+On	开
+Add	添加
+All	全部
+Any	任意
+App	应用
+Box	盒子
+Bug	缺陷
+Day	天
+End	结束
+Eye	眼睛
+Fit	适应
+Git	Git
+Hue	色相
+Key	密钥
+Low	低
+Mac	Mac
+New	新建
+Now	现在
+Off	关
+Org	组织
+Pin	置顶
+Pro	专业版
+Ran	已运行
+Red	红色
+Run	运行
+Tab	标签页
+Tag	标签
+Tip	提示
+Via	通过
+Web	网页
+You	你
+Acme	Acme
+Back	返回
+Bing	Bing
+Blue	蓝色
+Blur	模糊
+Bold	粗体
+Capy	Capy
+Chat	聊天
+Chip	标签
+Code	代码
+Copy	复制
+Crew	团队
+Dark	深色
+Date	日期
+Deal	交易
+Diff	差异
+Disk	磁盘
+Dock	机器坞
+Done	完成
+Edit	编辑
+Fade	淡出
+Fast	快速
+File	文件
+Fire	火焰
+Flag	标记
+Flex	弹性
+Fold	折叠
+Fork	分叉
+Free	免费
+From	来自
+Full	完整
+Goal	目标
+Gray	灰色
+High	高
+Hold	按住
+Home	首页
+Icon	图标
+Idea	想法
+Idle	空闲
+Info	信息
+Join	加入
+Keep	保留
+Keys	密钥
+Left	左侧
+Lime	青柠
+Link	链接
+Logo	标志
+Main	主要
+Mode	模式
+More	更多
+Mute	静音
+Name	名称
+Next	下一步
+None	无
+Note	备注
+Okta	Okta
+Once	一次
+Open	打开
+Opus	Opus
+Path	路径
+Pick	选择
+Ping	Ping
+Pink	粉色
+Plan	套餐
+Port	端口
+Read	读取
+Role	角色
+Save	保存
+Send	发送
+Sent	已发送
+Sort	排序
+Tabs	标签页
+Tags	标签
+Task	任务
+Team	团队
+Text	文本
+This	此
+Time	时间
+Tray	托盘
+Type	类型
+Undo	撤销
+View	视图
+Wait	等待
+When	当
+Actor	参与者
+Added	已添加
+Admin	管理员
+After	之后
+Agent	智能体
+Akhil	Akhil
+Alert	警报
+Alias	别名
+Allow	允许
+Asked	已询问
+Auth0	Auth0
+Azure	Azure
+Blank	空白
+Build	构建
+Cards	卡片
+Chart	图表
+Chips	标签
+Clock	时钟
+Close	关闭
+Cloud	云端
+Codex	Codex
+Color	颜色
+Count	数量
+Debug	调试
+Diffs	差异
+Docks	机器坞
+Draft	草稿
+Drive	云盘
+Email	邮箱
+Ended	已结束
+Error	错误
+Fatal	致命
+Field	字段
+Filed	已提交
+Files	文件
+Flags	标记
+Ghost	幽灵
+Goals	目标
+Green	绿色
+Guide	指南
+Haiku	Haiku
+Hooks	钩子
+Hours	小时
+Hyper	Hyper
+Icons	图标
+Image	图片
+Inbox	收件箱
+Input	输入
+Label	标签
+Large	大
+Layer	图层
+Light	浅色
+Menus	菜单
+Merge	合并
+Modal	模态框
+Model	模型
+Never	从不
+No PR	无 PR
+Order	顺序
+Other	其他
+Owner	所有者
+Pages	页面
+Panes	窗格
+Paper	纸张
+Phone	手机
+Photo	照片
+Power	电源
+Proof	证明
+Quote	引用
+Range	范围
+React	React
+Reads	读取
+Ready	就绪
+Reply	回复
+Retry	重试
+Revyl	Revyl
+Right	右侧
+Scope	范围
+Shape	形状
+Share	分享
+Sheet	面板
+Shell	Shell
+Shift	Shift
+Shown	已显示
+Since	自
+Siren	Siren
+Sizes	尺寸
+Skill	技能
+Slack	Slack
+Small	小
+Spend	支出
+Stale	过期
+Start	开始
+State	状态
+Steps	步骤
+Swarm	Swarm
+Table	表格
+Tests	测试
+Theme	主题
+Title	标题
+To do	待办
+Toast	提示
+Today	今天
+Token	令牌
+Tools	工具
+Total	总计
+Truck	Truck
+Ultra	Ultra
+Unpin	取消置顶
+Usage	用量
+Users	用户
+Value	值
+Vault	Vault
+Video	视频
+Where	位置
+Wrote	已写入
+a goal	一个目标
+a port	一个端口
+Accent	强调色
+Access	访问权限
+Active	活跃
+Adding	添加中
+Admins	管理员
+Alerts	警报
+Anyone	任何人
+As you	如你
+Asking	询问中
+Author	作者
+Avatar	头像
+Badges	徽章
+Banned	已封禁
+Base64	Base64
+Before	之前
+Branch	分支
+Budget	预算
+Builds	构建
+Cached	已缓存
+Canary	金丝雀
+Cancel	取消
+Center	居中
+Change	更改
+Charts	图表
+Checks	检查
+Claude	Claude
+Cloned	已克隆
+Closed	已关闭
+Clouds	云端
+Colors	颜色
+Commit	提交
+Config	配置
+Custom	自定义
+Cycles	周期
+Danger	危险
+Delete	删除
+Design	设计
+Detail	详情
+Device	设备
+Dialog	对话框
+Docker	Docker
+Domain	域名
+Drafts	草稿
+Drawer	抽屉
+Drives	云盘
+Earned	已获得
+Edited	已编辑
+Editor	编辑器
+Effect	Effect
+Enable	启用
+Expand	展开
+Failed	失败
+Filing	提交中
+Filled	已填写
+Filter	筛选
+Folder	文件夹
+Forget	忘记
+Friday	星期五
+GitHub	GitHub
+Google	Google
+Got it	知道了
+Guides	指南
+Header	头部
+Hidden	隐藏
+Ignore	忽略
+Images	图片
+Import	导入
+In use	使用中
+Inputs	输入
+Issuer	签发者
+Issues	议题
+Italic	斜体
+Key ID	密钥 ID
+Labels	标签
+Latest	最新
+Layout	布局
+Limits	限制
+Linear	Linear
+Manage	管理
+Medium	中
+Member	成员
+Memory	记忆
+Merged	已合并
+Mobile	移动端
+Models	模型
+Monday	星期一
+Notice	通知
+Opened	已打开
+Orange	橙色
+Origin	来源
+Output	输出
+Paired	已配对
+Parent	父级
+Passed	已通过
+Paused	已暂停
+People	成员
+Period	周期
+Phones	手机
+Pinned	已置顶
+Plugin	插件
+Posted	已发布
+Public	公开
+Purple	紫色
+Pushed	已推送
+Queued	排队中
+Reason	原因
+Region	区域
+Reload	重新加载
+Remove	移除
+Rename	重命名
+Revert	还原
+Review	评审
+Revoke	撤销
+Rocket	火箭
+Rotate	轮换
+Search	搜索
+Select	选择
+Server	服务器
+Settle	结算
+Shared	已共享
+Sheets	面板
+Skills	技能
+Slides	幻灯片
+Sonnet	Sonnet
+Source	来源
+States	状态
+Status	状态
+Steady	稳定
+Sunday	星期日
+Switch	切换
+System	系统
+Tablet	平板
+Tagged	已标记
+Target	目标
+Themes	主题
+Thread	线程
+Toggle	切换
+Tokens	令牌
+Trophy	奖杯
+Unfold	展开
+Unlink	取消关联
+Unmute	取消静音
+Upload	上传
+Urgent	紧急
+Verify	验证
+Waking	唤醒中
+Window	窗口
+Yellow	黄色
+Actions	操作
+Address	地址
+Allowed	已允许
+Android	Android
+API key	API 密钥
+Approve	批准
+Archive	归档
+are not	不是
+Balance	余额
+Banning	封禁中
+Big Guy	Big Guy
+Billing	账单
+Blocked	已阻止
+Browser	浏览器
+Buttons	按钮
+Cancels	取消
+Captain	队长
+Caution	注意
+Changed	已更改
+Changes	更改
+Channel	频道
+Clarify	澄清
+Cloning	克隆中
+Command	命令
+Comment	评论
+Compact	压缩
+Confirm	确认
+Created	已创建
+Creator	创建者
+Credits	额度
+Custom…	自定义…
+Decline	拒绝
+Default	默认
+Density	密度
+Desktop	桌面
+Details	详情
+Devices	设备
+Diagram	图表
+Disable	禁用
+Discard	放弃
+Dismiss	忽略
+Domains	域名
+Dormant	休眠
+Editing	编辑中
+Enabled	已启用
+Expired	已过期
+Expires	到期
+Explore	探索
+Fable 5	Fable 5
+Failure	失败
+Feature	功能
+Fetched	已获取
+Filters	筛选
+Fitting	适合
+Folders	文件夹
+Forward	转发
+General	通用
+GPT-5.6	GPT-5.6
+Headers	请求头
+History	历史
+In sync	已同步
+Install	安装
+Invalid	无效
+Invites	邀请
+Jump to	跳转到
+Just me	仅自己
+Keep it	保留
+Linking	关联中
+Listing	列出中
+Loading	加载中
+Log out	退出登录
+Machine	机器
+Made by	制作者
+Main CI	主 CI
+Members	成员
+Merging	合并中
+Move to	移动到
+My team	我的团队
+Neutral	中性
+New tab	新标签页
+No goal	无目标
+No plan	无套餐
+No tags	无标签
+Not now	暂不
+Not set	未设置
+Not yet	尚未
+Offline	离线
+Opening	打开中
+Options	选项
+Outline	大纲
+Package	包
+Palette	调色板
+Passing	通过
+Payment	支付
+Pending	等待中
+Pin tab	固定标签页
+Pinning	固定中
+Plugins	插件
+Popular	热门
+Preview	预览
+Private	私有
+Profile	个人资料
+Project	项目
+Reading	读取中
+Refills	补充
+Refresh	刷新
+Removed	已移除
+Renamed	已重命名
+Replace	替换
+Replied	已回复
+Resolve	解决
+Restore	恢复
+Results	结果
+Retried	已重试
+Revenue	收入
+Reviews	评审
+Revoked	已撤销
+Routing	路由
+Run now	立即运行
+Running	运行中
+Runs at	运行于
+Runs on	运行在
+Runtime	运行时
+Scripts	脚本
+Send to	发送到
+Service	服务
+Settled	已结算
+Sharing	共享中
+Ship it	发布
+Show me	展示给我
+Sidebar	侧边栏
+Sign in	登录
+Sign up	注册
+Sign-in	登录
+Skipped	已跳过
+Snoozed	已延后
+Sort by	排序方式
+Sorting	排序中
+Stacked	堆叠
+Started	已开始
+Startup	启动
+Stopped	已停止
+Subject	主题
+Success	成功
+Summary	摘要
+Support	支持
+Tagging	标记中
+Tailnet	Tailnet
+Threads	线程
+Timeout	超时
+Tooltip	工具提示
+Trigger	触发器
+Try now	立即试用
+Tuesday	星期二
+Turn on	开启
+Unfiled	未归档
+Updated	已更新
+Updates	更新
+Used up	已用完
+user ID	用户 ID
+User ID	用户 ID
+Version	版本
+Visuals	视觉效果
+Waiting	等待中
+Warning	警告
+Web app	网页版
+Welcome	欢迎
+Writing	写入中
+Zoom in	放大
+Zoom In	放大
+Accepted	已接受
+Accounts	账户
+Activity	活动
+Add more	添加更多
+Add rule	添加规则
+Add team	添加团队
+After GA	正式发布后
+an emoji	一个表情
+an event	一个事件
+Annotate	标注
+Answered	已回答
+API keys	API 密钥
+Approved	已批准
+Archived	已归档
+Argument	参数
+Artifact	产物
+Assigned	已分配
+Assignee	负责人
+At login	登录时
+At reset	重置时
+Audience	受众
+AWS said	AWS 表示
+Base URL	基础 URL
+bee, fly	蜜蜂、苍蝇
+Behavior	行为
+Blocking	阻塞
+Bot list	机器人列表
+Branches	分支
+build ID	构建 ID
+Bulk bar	批量操作栏
+by title	按标题
+Captains	队长
+Capy Max	Capy Max
+Category	类别
+Collapse	折叠
+Combobox	组合框
+Commands	命令
+Comments	评论
+Composer	输入框
+Continue	继续
+Copy URL	复制 URL
+Creating	创建中
+Database	数据库
+Deadline	截止时间
+Decision	决策
+DeepWiki	DeepWiki
+Degraded	降级
+Detected	已检测到
+Disabled	已禁用
+Document	文档
+Dot grid	点阵
+Download	下载
+Due date	截止日期
+Endpoint	端点
+Estimate	估算
+Event ID	事件 ID
+Everyone	所有人
+Featured	精选
+Feedback	反馈
+Fetching	获取中
+Filtered	已筛选
+Find tag	查找标签
+Fork PRs	分叉 PR
+Greeting	问候语
+Group by	分组方式
+Grouping	分组
+Hardware	硬件
+Hostname	主机名
+Imported	已导入
+Included	已包含
+Initials	首字母
+Internal	内部
+Interval	间隔
+Jam chat	Jam 聊天
+JWKS URL	JWKS URL
+Keycloak	Keycloak
+Link URL	链接 URL
+Machines	机器
+Markdown	Markdown
+Matching	匹配中
+Measured	已测量
+Memories	记忆
+Mentions	提及
+Messaged	已发消息
+Messages	消息
+model ID	模型 ID
+Model ID	模型 ID
+New deal	新交易
+New role	新角色
+Next ask	下一个请求
+Next tab	下一个标签页
+No label	无标签
+No limit	无限制
+No rules	无规则
+No tools	无工具
+On hover	悬停时
+OneLogin	OneLogin
+Only you	仅你
+Open now	立即打开
+Open row	打开行
+Open URL	打开 URL
+Operator	运算符
+Optional	可选
+Ordering	排序
+Organize	整理
+Original	原始
+Overview	概览
+Passkeys	通行密钥
+Password	密码
+Personal	个人
+Platform	平台
+play, go	播放、前往
+PR asset	PR 资源
+Presence	在线状态
+Previews	预览
+Previous	上一个
+Priority	优先级
+Progress	进度
+Projects	项目
+Provider	提供商
+Question	问题
+Received	已收到
+Referred	已推荐
+Removing	移除中
+Renaming	重命名中
+Reopened	已重新打开
+Replying	回复中
+Reported	已报告
+Resolved	已解决
+Retrying	重试中
+Reviewed	已评审
+Role ARN	角色 ARN
+Sad Capy	难过的 Capy
+Saturday	星期六
+Security	安全
+Selected	已选择
+Send now	立即发送
+Settings	设置
+Shipping	运输
+Snapshot	快照
+Sonnet 5	Sonnet 5
+Spending	支出
+Starting	启动中
+Stop run	停止运行
+Stopping	停止中
+Tag name	标签名称
+Terminal	终端
+Textarea	文本域
+Thinking	思考中
+Thursday	星期四
+Timezone	时区
+Token ID	令牌 ID
+Tomorrow	明天
+Transfer	转移
+Triggers	触发器
+Turn off	关闭
+Unbanned	已解封
+Uncapped	无上限
+Unfiling	取消提交
+Unpinned	已取消置顶
+Untagged	已取消标记
+Updating	更新中
+Uploaded	已上传
+Variable	变量
+Versions	版本
+Viewport	视口
+Warnings	警告
+Watching	关注中
+Won't do	不做
+Worktree	工作树
+X circle	X 圆圈
+Zoom out	缩小
+Zoom Out	缩小
+a Captain	一个队长
+A project	一个项目
+A100 80GB	A100 80GB
+All eight	全部八个
+All emoji	所有表情
+All files	所有文件
+Analytics	分析
+Archiving	归档中
+Arguments	参数
+Audit log	审计日志
+Auto-wake	自动唤醒
+Automatic	自动
+BCDF-GHJK	BCDF-GHJK
+Breakdown	明细
+Cancelled	已取消
+Capy said	Capy 说
+Changelog	更新日志
+Check-ins	签到
+Checkmark	对勾
+Chip menu	标签菜单
+Client ID	客户端 ID
+Clipboard	剪贴板
+Close tab	关闭标签页
+Code size	代码大小
+Commented	已评论
+Completed	已完成
+Confirmed	已确认
+Connected	已连接
+Copy cell	复制单元格
+Copy link	复制链接
+Copy Link	复制链接
+Copy text	复制文本
+Crew size	团队规模
+Dark page	深色页面
+Diff body	差异内容
+Diff view	差异视图
+Direction	方向
+Done when	完成条件
+Duplicate	创建副本
+Every ask	所有请求
+File link	文件链接
+Frequency	频率
+Full name	全名
+Generated	已生成
+Hand over	移交
+Heading 1	标题 1
+Heading 2	标题 2
+Heading 3	标题 3
+Hourglass	沙漏
+Important	重要
+Importing	导入中
+In 1 hour	1 小时后
+In flight	进行中
+In review	评审中
+Inspected	已检查
+Interface	界面
+Issues v1	议题 v1
+JumpCloud	JumpCloud
+Keep plan	保留套餐
+Keys only	仅密钥
+Last test	上次测试
+Looked up	已查找
+Marketing	营销
+MCP guide	MCP 指南
+MCP setup	MCP 配置
+Messaging	消息
+Namespace	命名空间
+Needs you	需要你处理
+New issue	新建议题
+Next item	下一项
+Next page	下一页
+Next tick	下一轮
+Next turn	下一轮
+No access	无访问权限
+No charge	不收费
+No drives	无云盘
+No skills	无技能
+Not known	未知
+Not ready	未就绪
+Olive Hay	Olive Hay
+On a card	在卡片上
+Open full	打开完整视图
+Opened by	打开者
+Organized	已整理
+Over time	随时间
+Parachute	降落伞
+Permanent	永久
+Placement	位置
+Plan mode	计划模式
+Posted to	发布到
+PR author	PR 作者
+PR merged	PR 已合并
+PR status	PR 状态
+Principal	主体
+Promotion	推广
+Published	已发布
+Qualified	合格
+Quit Capy	退出 Capy
+Randomize	随机
+Reactions	表情回应
+Read logs	读取日志
+Reasoning	推理
+Reconnect	重新连接
+Recovered	已恢复
+Referrals	推荐
+Relations	关系
+Reporting	报告
+Reset all	全部重置
+Responses	响应
+Reviewers	评审人
+Run limit	运行限制
+Sandboxes	沙箱
+Save file	保存文件
+Scheduled	已计划
+See plans	查看套餐
+Separator	分隔符
+Served as	曾担任
+setup key	配置密钥
+Ship both	全部发布
+Shortcuts	快捷键
+Show Capy	显示 Capy
+Side chat	侧边聊天
+Stated by	声明者
+Sub pages	子页面
+Subagents	子智能体
+Subscribe	订阅
+Suggested	建议
+SuperGrok	SuperGrok
+tag, sale	标签、促销
+Tailscale	Tailscale
+Take over	接管
+Teammates	队友
+Telemetry	遥测
+Tenant ID	租户 ID
+Test tube	试管
+Text cuts	文本截断
+Timed out	已超时
+Tool rows	工具行
+Top level	顶层
+Top-level	顶层
+Transport	传输
+Triggered	已触发
+Try again	重试
+Turn into	转换为
+UI digest	UI 摘要
+Ultrafast	超快
+Un-settle	取消结算
+Unarchive	取消归档
+Unbanning	解封中
+Unlimited	无限制
+Unpinning	取消固定中
+Unresolve	取消解决
+Untagging	取消标记中
+Uploading	上传中
+Usage cap	用量上限
+Variables	变量
+View name	视图名称
+Wallpaper	壁纸
+Wednesday	星期三
+Wireframe	线框图
+With Capy	与 Capy
+With icon	带图标
+Withdrawn	已撤回
+Workspace	工作区
+Your list	你的列表
+a question	一个问题
+a subagent	一个子智能体
+Add a dock	添加机器坞
+Add a note	添加备注
+Add labels	添加标签
+Add people	添加成员
+Add plugin	添加插件
+Add target	添加目标
+Agent hint	智能体提示
+All merged	全部已合并
+All skills	所有技能
+Any filter	任意筛选
+API format	API 格式
+Appearance	外观
+Audio view	音频视图
+Auth mount	认证挂载
+Auto-merge	自动合并
+Automation	自动化
+Background	背景
+Benchmarks	基准测试
+Block type	块类型
+Blocked by	被阻塞
+Breadcrumb	面包屑
+Brightness	亮度
+bug, issue	缺陷、议题
+Cancelling	取消中
+Capy Brown	Capy Brown
+Capy Drive	Capy 云盘
+Capy model	Capy 模型
+Chip strip	标签条
+chip, esim	芯片、eSIM
+CI results	CI 结果
+Claude Max	Claude Max
+Close find	关闭查找
+Code block	代码块
+Compact at	压缩阈值
+Compare to	比较
+Conclusion	结论
+Connecting	连接中
+Connection	连接
+Continuing	继续中
+Copy field	复制字段
+Crash card	崩溃卡片
+Created by	创建者
+Credential	凭据
+Crew rules	团队规则
+Crew sweep	团队巡检
+crown, vip	皇冠、VIP
+Cyber Opus	Cyber Opus
+Delete row	删除行
+Disconnect	断开连接
+Dock pools	机器坞池
+Dock token	机器坞令牌
+DuckDuckGo	DuckDuckGo
+Email code	邮箱验证码
+Entra said	Entra 表示
+Every push	每次推送
+Expand all	全部展开
+Experiment	实验
+Expiration	过期时间
+Expires on	到期于
+Find actor	查找参与者
+Find label	查找标签
+Find model	查找模型
+First four	前四个
+Foreground	前台
+Formatting	格式化
+hashtag, #	话题标签、#
+Hide files	隐藏文件
+Hide guide	隐藏指南
+In Explore	在探索中
+Inbox done	收件箱已完成
+Inheriting	继承中
+Initialize	初始化
+Insert tag	插入标签
+Inspecting	检查中
+Install in	安装到
+Invitation	邀请
+Is blocked	已阻止
+Issue file	议题文件
+Issue page	议题页面
+Issue pane	议题窗格
+Issue sync	议题同步
+Issued for	签发对象
+issuer URL	签发者 URL
+Issuer URL	签发者 URL
+Label name	标签名称
+Login file	登录文件
+Looking up	查找中
+Make owner	设为所有者
+Match case	区分大小写
+Max output	最大输出
+MCP server	MCP 服务器
+Microphone	麦克风
+Middle cut	中间截断
+My threads	我的线程
+Names only	仅名称
+Navigation	导航
+New folder	新建文件夹
+New iPhone	新 iPhone
+New thread	新线程
+New Thread	新线程
+New Window	新窗口
