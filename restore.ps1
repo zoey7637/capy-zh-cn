@@ -47,6 +47,28 @@ function Find-AppDir([string]$Explicit) {
   return ""
 }
 
+function Get-AsarVersion([string]$AsarPath) {
+  try {
+    $fs = [System.IO.File]::OpenRead($AsarPath)
+    try {
+      $br = New-Object System.IO.BinaryReader($fs)
+      $null = $br.ReadUInt32()
+      $headerSize = $br.ReadUInt32()
+      $null = $br.ReadUInt32()
+      $jsonSize = $br.ReadUInt32()
+      $json = [System.Text.Encoding]::UTF8.GetString($br.ReadBytes([int]$jsonSize))
+      $h = $json | ConvertFrom-Json
+      $pkg = $h.files.'package.json'
+      if (-not $pkg) { return "" }
+      $off = 8 + [int64]$headerSize + [int64]$pkg.offset
+      $null = $fs.Seek($off, [System.IO.SeekOrigin]::Begin)
+      $txt = [System.Text.Encoding]::UTF8.GetString($br.ReadBytes([int]$pkg.size))
+      $p = $txt | ConvertFrom-Json
+      return [string]$p.version
+    } finally { $fs.Dispose() }
+  } catch { return "" }
+}
+
 $AppDir = Find-AppDir $AppDir
 if (-not $AppDir) { Fail "找不到 Capy 安装目录，请用 -AppDir 指定。" }
 Write-Step "Capy 目录: $AppDir"
@@ -69,6 +91,16 @@ if (Get-Process -Name "Capy" -ErrorAction SilentlyContinue) {
 
 $bakShell = Join-Path $BackupDir "_shell.html"
 $bakAsar = Join-Path $BackupDir "app.asar"
+if (Test-Path -LiteralPath $MetaFile) {
+  try {
+    $meta = Get-Content -LiteralPath $MetaFile -Raw | ConvertFrom-Json
+    $curVer = Get-AsarVersion (Join-Path $AppDir "resources\app.asar")
+    if ($meta.version -and $curVer -and ([string]$meta.version -ne $curVer)) {
+      Write-Warn2 "备份版本 $($meta.version) 与当前安装版本 $curVer 不一致，还原可能导致版本不匹配。"
+      if (-not $Force) { Fail "如仍要继续，请加 -Force 参数。" }
+    }
+  } catch {}
+}
 if (Test-Path -LiteralPath $bakShell) {
   Copy-Item -LiteralPath $bakShell -Destination $ShellPath -Force
   Write-Ok "已还原 _shell.html"

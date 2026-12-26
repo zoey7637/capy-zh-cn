@@ -93,20 +93,45 @@ $LocalePath = Join-Path $AppDir "locales\zh-CN.pak"
 
 $ver = Get-AsarVersion $AsarPath
 Write-Step "Capy 版本: $ver"
-if ($ver -and $ver -ne "0.13.2") {
-  Write-Warn2 "本补丁针对 0.13.2 制作，当前版本 $ver 可能不兼容。"
+if ($ver -and $ver -ne "0.14.1") {
+  Write-Warn2 "本补丁针对 0.14.1 制作，当前版本 $ver 可能不兼容。"
   if (-not $Force) { Fail "如仍要继续，请加 -Force 参数。" }
 }
 
 New-Item -ItemType Directory -Force -Path $BackupDir | Out-Null
-$hadPak = Test-Path -LiteralPath $LocalePath
-if (-not (Test-Path -LiteralPath (Join-Path $BackupDir "_shell.html"))) {
-  Copy-Item -LiteralPath $ShellPath -Destination (Join-Path $BackupDir "_shell.html") -Force
-  Write-Ok "已备份 _shell.html"
+$bakShell = Join-Path $BackupDir "_shell.html"
+$bakAsar = Join-Path $BackupDir "app.asar"
+$metaVersion = ""
+$metaHadPak = $false
+if (Test-Path -LiteralPath $MetaFile) {
+  try {
+    $meta = Get-Content -LiteralPath $MetaFile -Raw | ConvertFrom-Json
+    $metaVersion = [string]$meta.version
+    $metaHadPak = [bool]$meta.hadPak
+  } catch {}
 }
-if (-not (Test-Path -LiteralPath (Join-Path $BackupDir "app.asar"))) {
-  Copy-Item -LiteralPath $AsarPath -Destination (Join-Path $BackupDir "app.asar") -Force
-  Write-Ok "已备份 app.asar"
+$shellText = [System.IO.File]::ReadAllText($ShellPath, [System.Text.Encoding]::UTF8)
+$isPatched = ($shellText -match [regex]::Escape($StartTag))
+if (-not $isPatched) {
+  try {
+    $asarText = [System.IO.File]::ReadAllText($AsarPath, [System.Text.Encoding]::UTF8)
+    if ($asarText -match "CAPY-ZH-CN-BOOTSTRAP") { $isPatched = $true }
+  } catch {}
+}
+$needBackup = (-not (Test-Path -LiteralPath $bakShell)) -or (-not (Test-Path -LiteralPath $bakAsar)) -or ($metaVersion -and $metaVersion -ne $ver)
+$hadPak = $metaHadPak
+if ($needBackup) {
+  if ($isPatched) {
+    Write-Warn2 "检测到已安装旧版补丁（备份版本 $metaVersion，当前版本 $ver），跳过备份以免覆盖原始文件。"
+  } else {
+    Copy-Item -LiteralPath $ShellPath -Destination $bakShell -Force
+    Copy-Item -LiteralPath $AsarPath -Destination $bakAsar -Force
+    $hadPak = Test-Path -LiteralPath $LocalePath
+    Write-Ok "已备份当前版本 ($ver) 的 _shell.html 和 app.asar"
+  }
+}
+if ((-not (Test-Path -LiteralPath $bakShell)) -or (-not (Test-Path -LiteralPath $bakAsar))) {
+  Fail "缺少原始文件备份，无法继续。"
 }
 @{ version = $ver; hadPak = $hadPak; installedAt = (Get-Date).ToString("o") } | ConvertTo-Json | Set-Content -LiteralPath $MetaFile -Encoding UTF8
 

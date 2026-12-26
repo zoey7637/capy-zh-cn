@@ -130,3 +130,29 @@ gh answered with too many bytes	gh 返回的字节过多
 No remote resolves a host	远程未解析到主机
 No download URL	没有下载 URL
 The response exceeded the byte response limit	响应超过字节限制
+Pin Tab	固定标签页
+Unpin Tab	取消固定标签页
+Next Tab	下一个标签页
+Previous Tab	上一个标签页
+Add a computer	添加电脑
+Pair with your other computer	与你的另一台电脑配对
+Sign in a browser	在浏览器中登录
+On the computer you already use, open Capy and choose File, then Add a Computer.	在你正在使用的电脑上打开 Capy，选择「文件」，然后选择「添加电脑」。
+Type these six digits on your other computer.	在你的另一台电脑上输入这六位数字。
+The digits did not match. Start again on both computers.	数字不匹配。请在两台电脑上重新开始。
+The window stopped answering. You can keep waiting or reload it.	窗口停止响应。你可以继续等待或重新加载。
+Capy's files were replaced or removed while it was running, so some pages can't load. Relaunch Capy to continue.	Capy 的文件在运行期间被替换或删除，部分页面无法加载。请重新启动 Capy 继续。
+This build does not update itself in this install	此构建不会在此安装中自动更新
+Update refused: trust state was removed outside Capy and is not reset	更新被拒绝：信任状态在 Capy 之外被移除且未重置
+Lowering protection needs this computer connected to Capy: try again when it is online	降低保护需要此电脑连接到 Capy：请在其在线后重试
+This computer is waiting for the server's record of its trust state	此电脑正在等待服务器记录其信任状态
+Trust state was removed outside Capy: reset trust on this computer first	信任状态在 Capy 之外被移除：请先重置此电脑的信任
+This computer's trust state changed while you confirmed: try again	在你确认期间此电脑的信任状态已更改：请重试
+This computer pairs only while its list has never held a key but its own: reset it in person first	此电脑仅在其密钥列表从未包含除自身以外的密钥时才能配对：请先亲自重置
+Pair is unknown or expired, or the code is wrong: start a new pair	配对未知或已过期，或代码错误：请开始新的配对
+The new computer's key list does not start with the key whose code was typed	新电脑的密钥列表不是以输入代码对应的密钥开头
+Sign in and pair this computer before using its device key	在使用此电脑的设备密钥前，请先登录并配对
+No browser is waiting to sign in. Start in the browser first.	没有浏览器正在等待登录。请先在浏览器中开始。
+File store stayed unavailable after retries	文件存储重试后仍不可用
+Unreadable ShipIt job	无法读取 ShipIt 任务
+Unsupported protocol launcher path	不支持的协议启动器路径

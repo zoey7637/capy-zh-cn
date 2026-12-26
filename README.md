@@ -1,6 +1,6 @@
 # Capy 汉化 中文
 
-Capy Desktop（Electron 桌面版）简体中文汉化补丁，针对 **0.13.2** 制作，支持一键安装与随时还原。
+Capy Desktop（Electron 桌面版）简体中文汉化补丁，针对 **0.14.1** 制作，支持一键安装与随时还原。
 
 - 渲染进程：7400+ 条静态词条 + 安全动态规则，覆盖设置、安全/通行密钥、推荐返利、队长设置、线程、评审、计费等界面。
 - 主进程：托盘菜单、系统对话框、通知等通过 `main-bootstrap.js` 汉化。
@@ -42,7 +42,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File restore.ps1 -Force
 
 ## 兼容性
 
-- 仅针对 **Capy Desktop 0.13.2**（Windows x64）制作，其他版本可能不兼容，脚本会提示并需要 `-Force` 才继续。
+- 仅针对 **Capy Desktop 0.14.1**（Windows x64）制作，其他版本可能不兼容，脚本会提示并需要 `-Force` 才继续。
 - Capy 自动更新后补丁可能失效：请先运行 `restore.cmd` 还原，再升级 Capy，等待补丁适配新版本。
 - 汉化只修改本地安装目录下的文件，不影响账号数据。
 
@@ -70,6 +70,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File restore.ps1 -Force
    ├─ manual1..8.tsv                # 手工词条（英文<TAB>中文）
    ├─ added-ext.json                # 合并自其他开源项目的词条
    ├─ extra-zh.js                   # 补充词条与动态规则
+   ├─ extra-014.js / extra-014b.js / extra-014c.js  # 0.14.x 新增词条
    ├─ dyn-rules.tsv                 # 动态规则原始表
    ├─ filter-rules2.js              # 规则安全过滤
    ├─ dyn-rules-safe.tsv            # 过滤后的规则
@@ -95,8 +96,8 @@ npm test           # 运行 jsdom 测试
 
 ## 补充翻译
 
-- 静态文案：在 `src/extra-zh.js` 的 `dict` 里加 `'English': '中文'`，或在 `src/manual*.tsv` 里加一行 `English<TAB>中文`。
-- 带变量的文案：在 `src/extra-zh.js` 的 `rules` 里加 `'模板 ${}': '译文 {0}'`（`${}` 是占位符，译文用 `{0}`、`{1}` 对应）。
+- 静态文案：在 `src/extra-zh.js` 或 `src/extra-014*.js` 的 `dict` 里加 `'English': '中文'`，或在 `src/manual*.tsv` 里加一行 `English<TAB>中文`。
+- 带变量的文案：在 `src/extra-zh.js` 或 `src/extra-014*.js` 的 `rules` 里加 `'模板 ${}': '译文 {0}'`（`${}` 是占位符，译文用 `{0}`、`{1}` 对应）。
 - 改完后重新运行 `node build.js && node gen.js`，把生成的 `l10n-zh.js` 复制到 Capy 的 `resources/renderer/` 目录，按 `Ctrl+R` 即可看到效果。
 
 ## 致谢
