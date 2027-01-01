@@ -93,8 +93,8 @@ $LocalePath = Join-Path $AppDir "locales\zh-CN.pak"
 
 $ver = Get-AsarVersion $AsarPath
 Write-Step "Capy 版本: $ver"
-if ($ver -and $ver -ne "0.14.1") {
-  Write-Warn2 "本补丁针对 0.14.1 制作，当前版本 $ver 可能不兼容。"
+if ($ver -and $ver -ne "0.14.2") {
+  Write-Warn2 "本补丁针对 0.14.2 制作，当前版本 $ver 可能不兼容。"
   if (-not $Force) { Fail "如仍要继续，请加 -Force 参数。" }
 }
 

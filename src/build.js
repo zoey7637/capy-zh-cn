@@ -2,7 +2,7 @@ const fs = require('fs');
 
 const dict = {};
 for (let i = 1; i <= 8; i++) {
-  for (const line of fs.readFileSync('manual' + i + '.tsv', 'utf8').split('\n')) {
+  for (const line of fs.readFileSync('manual' + i + '.tsv', 'utf8').split(/\r?\n/)) {
     if (!line.trim()) continue;
     const idx = line.indexOf('\t');
     if (idx < 0) continue;
@@ -27,6 +27,10 @@ const extra014b = require('./extra-014b.js');
 for (const [en, zh] of Object.entries(extra014b.dict)) dict[en] = zh;
 const extra014c = require('./extra-014c.js');
 for (const [en, zh] of Object.entries(extra014c.dict)) dict[en] = zh;
+for (const name of ['extra-0142a.js', 'extra-0142b.js', 'extra-0142c.js', 'extra-0142d.js', 'extra-0142e.js', 'extra-0142f.js', 'extra-0142g.js', 'extra-0142h.js']) {
+  const mod = require('./' + name);
+  for (const [en, zh] of Object.entries(mod.dict || {})) dict[en] = zh;
+}
 console.log('after extra', Object.keys(dict).length);
 
 const RISKY = new Set([
@@ -59,7 +63,7 @@ function addRule(tpl, zh) {
   for (let i = 0; i < parts.length - 1; i++) rep = rep.split('{' + i + '}').join('$' + (i + 1));
   rules.push({ re, rep, tpl });
 }
-for (const line of fs.readFileSync('dyn-rules-safe.tsv', 'utf8').split('\n')) {
+for (const line of fs.readFileSync('dyn-rules-safe.tsv', 'utf8').split(/\r?\n/)) {
   if (!line.trim()) continue;
   const idx = line.indexOf('\t');
   if (idx < 0) continue;

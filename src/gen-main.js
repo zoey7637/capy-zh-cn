@@ -1,7 +1,7 @@
 const fs = require('fs');
 
 const dict = {};
-for (const line of fs.readFileSync('main-dict.tsv', 'utf8').split('\n')) {
+for (const line of fs.readFileSync('main-dict.tsv', 'utf8').split(/\r?\n/)) {
   if (!line.trim()) continue;
   const i = line.indexOf('\t');
   if (i < 0) continue;
@@ -11,7 +11,7 @@ for (const line of fs.readFileSync('main-dict.tsv', 'utf8').split('\n')) {
 function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
 
 const rules = [];
-for (const line of fs.readFileSync('main-rules.tsv', 'utf8').split('\n')) {
+for (const line of fs.readFileSync('main-rules.tsv', 'utf8').split(/\r?\n/)) {
   if (!line.trim()) continue;
   const i = line.indexOf('\t');
   if (i < 0) continue;
